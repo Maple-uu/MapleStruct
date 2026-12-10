@@ -1,0 +1,73 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "editorial",
+ "order": 2,
+ "name": {
+  "zh": "杂志",
+  "en": "Editorial"
+ },
+ "summary": {
+  "zh": "像一份印刷刊物：不用方框，标题用华文中宋，细线分隔，暖色纸张底。适合对外展示、报告和简介。",
+  "en": "Like a printed journal: no boxes, serif display headings, hairline rules, warm paper. For public pages and reports."
+ },
+ "typeLabel": {
+  "zh": "标题华文中宋 · 正文等线",
+  "en": "headings STZhongsong serif · text DengXian"
+ },
+ "colorLabel": {
+  "zh": "浅色暖纸 · 克制强调（赭石）",
+  "en": "light warm paper · restrained accent (terracotta)"
+ },
+ "basedOn": "atelier",
+ "fonts": {
+  "body": [
+   "Segoe UI Variable Text",
+   "Segoe UI",
+   "DengXian",
+   "等线",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Georgia",
+   "STZhongsong",
+   "华文中宋",
+   "Songti SC",
+   "Noto Serif CJK SC",
+   "Source Han Serif SC",
+   "SimSun",
+   "serif"
+  ]
+ },
+ "params": {
+  "theme": "light",
+  "accent": "#b4532a",
+  "neutral": "sand",
+  "font": "humanist",
+  "heading_font": "serif",
+  "font_size": 15,
+  "spacing": "airy",
+  "radius": "none",
+  "shadow": "none",
+  "density": "comfortable",
+  "nav": "topbar",
+  "card": "flat",
+  "table": "minimal",
+  "chart": "clean",
+  "icon": "thin",
+  "motion": "standard",
+  "layout": "editorial",
+  "nav_style": "line",
+  "heading": "display",
+  "button": "outline",
+  "badge": "dot",
+  "backdrop": "tint",
+  "form_layout": "focused",
+  "calendar_view": "agenda",
+  "chart_style": "lollipop",
+  "kpi_style": "stat",
+  "table_layout": "standard"
+ }
+}

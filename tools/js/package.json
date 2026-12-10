@@ -1,0 +1,1 @@
+{"name":"ade-tools-js","private":true,"license":"Apache-2.0","version":"0.0.0","description":"Isolated dev tools for MapleStruct (browser testing, accessibility). Not part of the MapleStruct core.","license":"UNLICENSED","devDependencies":{"axe-core":"4.14.1","playwright-core":"1.65.2"}}

@@ -1,0 +1,79 @@
+{
+  "templateId": "harbor",
+  "name": "Harbor Enterprise",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Soft enterprise suite: a white header bar with search and notifications over a soft page list, a working column with a side column of rounded raised cards on a lightly tinted page, figures with trend lines, a table grouped by status and a stepped form.",
+  "suitableFor": {
+    "purposes": [
+      "internal-operations",
+      "procurement",
+      "finance",
+      "small-org",
+      "daily-use"
+    ],
+    "audiences": [
+      "staff",
+      "admins",
+      "mixed-skill"
+    ],
+    "modules": [
+      "dashboard",
+      "data-table",
+      "form",
+      "calendar",
+      "data-visualization"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#1c7ed6",
+    "neutral": "slate",
+    "font": "humanist",
+    "heading_font": "same",
+    "font_size": 15,
+    "spacing": "airy",
+    "radius": "large",
+    "shadow": "subtle",
+    "density": "comfortable",
+    "nav": "hybrid",
+    "nav_style": "soft",
+    "card": "raised",
+    "table": "lines",
+    "chart": "gridded",
+    "icon": "regular",
+    "motion": "standard",
+    "layout": "workspace",
+    "heading": "standard",
+    "button": "pill",
+    "badge": "soft",
+    "backdrop": "tint",
+    "table_layout": "grouped",
+    "kpi_style": "trend",
+    "chart_style": "bars",
+    "form_layout": "stepper",
+    "calendar_view": "month"
+  },
+  "layout": "Header bar (brand, search, notifications, user) + page list; working column (figures, recent items, chart) beside a side column (upcoming, periods) on a softly tinted page.",
+  "components": "Rounded raised cards, pill buttons, soft status labels, rows grouped under status headings, stepped form with progress.",
+  "references": [
+    {
+      "refId": "REF-GOVUK-QUESTIONS",
+      "borrowed": "one step at a time with a visible progress indicator"
+    },
+    {
+      "refId": "REF-CARBON-TABLE",
+      "borrowed": "grouped rows with a count in the group header"
+    }
+  ],
+  "strengths": [
+    "Approachable for mixed-skill teams; clear what needs action",
+    "Global search is always visible"
+  ],
+  "limitations": [
+    "Generous spacing shows fewer rows per screen",
+    "Side column needs ≥1280px; below that it stacks"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

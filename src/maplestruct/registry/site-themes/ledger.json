@@ -1,0 +1,74 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "ledger",
+ "order": 6,
+ "name": {
+  "zh": "账本",
+  "en": "Ledger"
+ },
+ "summary": {
+  "zh": "为大量数据而设计：深色侧栏、直角细线面板、斑马纹网格表格、指标条，一屏看得更多。适合台账、库存和财务。",
+  "en": "Made for lots of data: dark sidebar, square outlined panels, zebra grid tables, KPI strips — more on one screen."
+ },
+ "typeLabel": {
+  "zh": "全部等线（窄体数字）",
+  "en": "DengXian throughout, condensed figures"
+ },
+ "colorLabel": {
+  "zh": "浅色 · 深色导航 + 绿色强调",
+  "en": "light · dark navigation + green accent"
+ },
+ "basedOn": "ledger",
+ "fonts": {
+  "body": [
+   "Bahnschrift",
+   "Segoe UI",
+   "DengXian",
+   "等线",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Bahnschrift SemiBold",
+   "Bahnschrift",
+   "Segoe UI",
+   "DengXian",
+   "等线",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ]
+ },
+ "params": {
+  "theme": "light",
+  "accent": "#2b8a3e",
+  "neutral": "gray",
+  "font": "condensed",
+  "heading_font": "same",
+  "font_size": 14,
+  "spacing": "tight",
+  "radius": "none",
+  "shadow": "none",
+  "density": "compact",
+  "nav": "sidebar",
+  "card": "outline",
+  "table": "zebra",
+  "chart": "bold",
+  "icon": "regular",
+  "motion": "reduced",
+  "layout": "panels",
+  "nav_style": "contrast",
+  "heading": "caps",
+  "button": "solid",
+  "badge": "tag",
+  "backdrop": "plain",
+  "table_layout": "grid",
+  "kpi_style": "strip",
+  "form_layout": "sectioned",
+  "calendar_view": "timeline",
+  "chart_style": "bullet"
+ }
+}

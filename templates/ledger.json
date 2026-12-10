@@ -1,0 +1,79 @@
+{
+  "templateId": "ledger",
+  "name": "Ledger Swiss Grid",
+  "version": "2.1.0",
+  "origin": "research-synthesis",
+  "summary": "Swiss-style data console: black sidebar, condensed type, uppercase labels, square docked panels with header strips, a joined KPI strip, zebra tables and tag badges. Maximum rows per screen.",
+  "suitableFor": {
+    "purposes": [
+      "internal-operations",
+      "procurement",
+      "finance",
+      "data-heavy",
+      "daily-use"
+    ],
+    "audiences": [
+      "admins",
+      "power-users",
+      "daily-use"
+    ],
+    "modules": [
+      "data-table",
+      "form",
+      "dashboard"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#1864ab",
+    "neutral": "gray",
+    "font": "condensed",
+    "heading_font": "same",
+    "font_size": 14,
+    "spacing": "tight",
+    "radius": "none",
+    "shadow": "none",
+    "density": "compact",
+    "nav": "sidebar",
+    "card": "outline",
+    "table": "zebra",
+    "chart": "bold",
+    "icon": "regular",
+    "motion": "reduced",
+    "layout": "panels",
+    "nav_style": "contrast",
+    "heading": "caps",
+    "button": "solid",
+    "badge": "tag",
+    "backdrop": "plain",
+    "table_layout": "grid",
+    "kpi_style": "strip",
+    "form_layout": "inline",
+    "calendar_view": "timeline"
+  },
+  "layout": "Full-width panels: black sidebar, joined KPI strip divided by 1px rules, panels with grey header strips, minimal page margins.",
+  "components": "Square outlined panels, uppercase condensed section labels, square filled buttons, uppercase tag badges, zebra tables, solid zero-baseline bars.",
+  "references": [
+    {
+      "refId": "REF-CARBON-TABLE",
+      "borrowed": "small row height, toolbar discipline"
+    },
+    {
+      "refId": "REF-CARBON-THEMES",
+      "borrowed": "token roles stay fixed, only values change"
+    }
+  ],
+  "strengths": [
+    "Most rows and figures per screen",
+    "Strong grid makes scanning and comparing fast for daily experts"
+  ],
+  "limitations": [
+    "Austere; uppercase labels read slower for occasional users",
+    "Condensed face (Bahnschrift) falls back to a regular sans where not installed"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). Sources are reference-only; no code, assets, brand colours or copy taken.",
+  "changes": [
+    "Phase 08: spreadsheet grid table, joined figure strip, inline form labels, timeline calendar."
+  ]
+}

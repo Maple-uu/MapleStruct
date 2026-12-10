@@ -1,0 +1,78 @@
+{
+  "templateId": "command",
+  "name": "Command Center",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Dark operations console: a header bar with global search and notifications above a dark page list, a 12-column grid where the chart leads, monospaced figures with trend lines, a spreadsheet grid table and a timeline calendar.",
+  "suitableFor": {
+    "purposes": [
+      "monitoring",
+      "analytics",
+      "data-heavy",
+      "internal-operations"
+    ],
+    "audiences": [
+      "power-users",
+      "analysts",
+      "long-sessions",
+      "admins"
+    ],
+    "modules": [
+      "dashboard",
+      "data-visualization",
+      "data-table",
+      "calendar"
+    ]
+  },
+  "params": {
+    "theme": "dark",
+    "accent": "#f59f00",
+    "neutral": "gray",
+    "font": "mono",
+    "heading_font": "condensed",
+    "font_size": 13,
+    "spacing": "tight",
+    "radius": "small",
+    "shadow": "none",
+    "density": "compact",
+    "nav": "hybrid",
+    "nav_style": "contrast",
+    "card": "outline",
+    "table": "lines",
+    "chart": "gridded",
+    "icon": "regular",
+    "motion": "reduced",
+    "layout": "grid",
+    "heading": "caps",
+    "button": "solid",
+    "badge": "tag",
+    "backdrop": "plain",
+    "table_layout": "grid",
+    "kpi_style": "trend",
+    "chart_style": "bars",
+    "form_layout": "inline",
+    "calendar_view": "timeline"
+  },
+  "layout": "Header bar (brand, search, notifications) + page list; 12-column dashboard grid with the chart first, figures in a row above.",
+  "components": "Monospaced figures with trend lines, uppercase condensed headings, spreadsheet grid with full cell rules, gridded bar charts, timeline lanes.",
+  "references": [
+    {
+      "refId": "REF-CARBON-THEMES",
+      "borrowed": "dark surface layering (surfaces lighten as they rise)"
+    },
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "borrowed": "axis and grid treatment for dense charts"
+    }
+  ],
+  "strengths": [
+    "Very high density; reads well on large screens in dim rooms",
+    "Monospaced figures align in columns"
+  ],
+  "limitations": [
+    "Dark theme and monospace are tiring for long reading",
+    "Not suited to occasional or public users"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "ade.third-party-lock/0.1",
+  "reviewedAt": "2026-12-06",
+  "policy": "Third-party code is reviewed before it runs, pinned by version and hash, kept out of git (see .gitignore) and is optional: ADE's core stays standard-library Python and works without any of it.",
+  "components": [
+    {
+      "name": "playwright-core",
+      "version": "1.65.2",
+      "license": "Apache-2.0",
+      "location": "tools/js/node_modules (npm, lockfile tools/js/package-lock.json)",
+      "integrity": "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==",
+      "install": "npm install --save-dev --save-exact --ignore-scripts --no-audit --no-fund playwright-core@1.65.2 axe-core@4.14.1 (in tools/js)",
+      "notes": "No install scripts executed; no browser downloaded — drives the installed Edge 158 via executablePath. Runs only from tools/js/*.mjs."
+    },
+    {
+      "name": "axe-core",
+      "version": "4.14.1",
+      "license": "MPL-2.0",
+      "location": "tools/js/node_modules",
+      "integrity": "sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==",
+      "notes": "Used unmodified (axe.min.js injected into the page under test). MPL-2.0 file-level copyleft applies only if its files are modified and distributed."
+    },
+    {
+      "name": "ui-ux-pro-max-cli",
+      "version": "2.15.0",
+      "license": "MIT",
+      "location": "third_party/vendor/ui-ux-pro-max/2.15.0 (scripts/ + data/ copied from the package's assets/)",
+      "download": "npm pack ui-ux-pro-max-cli@2.15.0 → third_party/quarantine/ui-ux-pro-max-2.15.0/",
+      "tarballSha256": "50966c6c1cf99db6c9706222df6a3094e8043413e8b94a477ff8339ebc3fef52",
+      "integrity": "sha512-D0J/C40xrzzi5si6ZLtRGbEE5v3QjL7d4wJNnasmP3yfDSrGiuqVCdwQiqCNnIkbqOuVoA/uonR2o1WKXh3urw==",
+      "integrityCheck": "computed sha512 of the downloaded tarball equals npm registry dist.integrity",
+      "review": "scripts/core.py, design_system.py, reasoning_contract.py, search.py: imports csv/difflib/re/pathlib/math/collections/json/os/sys/io/tempfile/datetime only; no network, no subprocess; file writes only with --persist (ADE never passes it). Installer CLI dist/index.js (344 KB bundle) contacts api.github.com in --legacy mode and writes agent skill folders — NOT run. tests/ not vendored.",
+      "invocation": "python -E -s <vendor>/scripts/search.py … --json, cwd = empty temporary directory"
+    },
+    {
+      "name": "open-design (source)",
+      "version": "open-design-v0.27.3 (commit 2fadcd53cdd628e4e5f771f31a7298c15a288658)",
+      "license": "Apache-2.0",
+      "location": "third_party/quarantine/open-design-0.27.3/ (full tarball, 16 813 entries); third_party/vendor/opendesign/0.27.3/ (5 reviewed files + 2 sample packages + LICENSE)",
+      "download": "https://codeload.github.com/nexu-io/open-design/tar.gz/refs/tags/open-design-v0.27.3",
+      "tarballSha256": "ecb976ba0c42e1e01c58d93d8844a7ba5ec6f12f6b6aa714c24574f008d295ed",
+      "vendoredFiles": [
+        "design-systems/_schema/manifest.schema.ts",
+        "apps/daemon/src/design-systems/index.ts",
+        "apps/daemon/src/design-systems/frontmatter.ts",
+        "apps/daemon/src/design-systems/swift-colors.ts",
+        "LICENSE",
+        "design-systems/bento/",
+        "design-systems/ant/"
+      ],
+      "review": "manifest.schema.ts, frontmatter.ts and swift-colors.ts have no imports and no I/O; from index.ts only 12 pure functions are extracted and run (isProjectManifest, summarize, extractCategory, extractSurface, isDesignSystemSurface, cleanTitle, extractSwatches, pickSwatchRow, pickFinalSwatchRow, swatchesFromFrontmatter, normalizeHex, stringField). The daemon, database, MCP server and model calls are not run."
+    },
+    {
+      "name": "open-design desktop installer",
+      "version": "0.27.3",
+      "license": "Apache-2.0 (application); bundled third-party content separately licensed",
+      "location": "third_party/quarantine/open-design-0.27.3/open-design-0.27.3-win-x64-setup.exe (466 049 577 bytes) — NOT installed",
+      "download": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-win-x64-setup.exe",
+      "sha256": "487d949c637063a1a6da7cf8c0660683b8aad3d8e0789dd405ceb83c4fa0ce4d",
+      "sha256MatchesRelease": true,
+      "authenticode": "NotSigned (Get-AuthenticodeSignature, 2026-12-06)",
+      "notes": "Installation would run an unsigned installer and a resident daemon; it is not required for the file-contract integration and needs separate user authorization."
+    },
+    {
+      "name": "@phosphor-icons/core",
+      "version": "2.1.1",
+      "license": "MIT",
+      "location": "third_party/cache/npm (tarball cache); fetched icons are written into the target package with LICENSE copy",
+      "integrity": "sha512-v4ARvrip4qBCImOE5rmPUylOEK4iiED9ZyKjcvzuezqMaiRASCHKcRIuvvxL/twvLpkfnEODCOJp5dM4eZilxQ==",
+      "notes": "Downloaded by `ade design asset-fetch`; integrity verified against registry metadata before any file is read; only SVG members and LICENSE are read from the archive."
+    }
+  ],
+  "phase032": {
+    "reviewedAt": "2026-12-07",
+    "newDependencies": [],
+    "note": "Phase 03.2 added no third-party code. The network guard is standard-library Python; the browser is the existing playwright-core 1.65.2 + local Edge. Test-only self-signed certificate tests/fixtures/tls/untrusted-test.* (generated locally, never trusted). mitmproxy / proxy.py considered and not installed (would need authorisation; TLS interception not wanted)."
+  }
+}

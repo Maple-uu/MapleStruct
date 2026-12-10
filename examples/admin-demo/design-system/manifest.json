@@ -1,0 +1,57 @@
+{
+  "schema": "ade.design-package/0.1",
+  "name": "Meridian Ops",
+  "version": "v1",
+  "generator": "ade.design 0.2.0",
+  "source": {
+    "session": "design-session/session.json",
+    "versionId": "v1",
+    "configSha256": "0e93ce0ef3fe3f14fad6fb4949dd621d808d4a692eb4afc75cf2ab69c543c2a1",
+    "userConfirmed": false
+  },
+  "preferences": {
+    "values": {
+      "density": "compact",
+      "radius": "small",
+      "motion": "reduced",
+      "summary_layout": "horizontal"
+    },
+    "provenance": {
+      "density": "P-001",
+      "radius": "P-002",
+      "motion": "P-003",
+      "summary_layout": "P-006"
+    }
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "sha256": "62321b3c06e56b83d9059836d672311221ef923918fd3aaeb5d144d4ed5b37b2"
+    },
+    {
+      "path": "tokens.json",
+      "sha256": "f1aa2cff1be875192d0cab8f20b1193610bc029a46ef66fb0ccd162c86492473"
+    },
+    {
+      "path": "tokens.css",
+      "sha256": "8e678cd49e437b3cf2f953123f6a5c1baaf82f5e658c7bf51a49d80dda4d2a86"
+    },
+    {
+      "path": "contrast.json",
+      "sha256": "df945a0ded07eccf7bf050157b471c6a1d8666cff98ad42ebe424b93b18b22fe"
+    },
+    {
+      "path": "RESEARCH_REPORT.md",
+      "sha256": "bcd8f83773e68087c0244dcc732a4bacf741f1717eede638a96e1a3f115054f9"
+    },
+    {
+      "path": "design-config.json",
+      "sha256": "e3f18b69b51f3826d23091cd1192e5c8f7958137e3dca49f74b97c905991b8f0"
+    }
+  ],
+  "compatibility": {
+    "dtcg": "2025.10 (colour/dimension objects); scoped values under $extensions.ade.scopes",
+    "opendesign": "package layout DESIGN.md + tokens.css + manifest.json per open-design-v0.27.3 docs; import NOT tested",
+    "frameworks": "framework-agnostic CSS custom properties; scopes via [data-page]/[data-component]"
+  }
+}

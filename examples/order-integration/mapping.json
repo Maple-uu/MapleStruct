@@ -1,0 +1,230 @@
+{
+  "schema": "ade.target-mapping/1",
+  "project": "Harbor Supply order desk",
+  "baseline": "2407cff",
+  "evidence": [
+    {
+      "topic": "stack",
+      "finding": "Python WSGI and SQLite",
+      "file": "app.py",
+      "needles": [
+        "from wsgiref.simple_server import make_server"
+      ]
+    },
+    {
+      "topic": "persistence",
+      "finding": "SQLite transaction per request",
+      "file": "app.py",
+      "needles": [
+        "with closing(sqlite3.connect(db)) as con, con:"
+      ]
+    },
+    {
+      "topic": "templates",
+      "finding": "Server-side Python string.Template",
+      "file": "app.py",
+      "needles": [
+        "return Template("
+      ]
+    },
+    {
+      "topic": "routes",
+      "finding": "GET /, /login, /orders, /new; POST /login, /orders, /receive",
+      "file": "app.py",
+      "needles": [
+        "path == \"/\"",
+        "path == \"/login\"",
+        "path == \"/orders\"",
+        "path == \"/new\"",
+        "path == \"/receive\""
+      ]
+    },
+    {
+      "topic": "components",
+      "finding": "Order list, status and sort filters, pagination",
+      "file": "templates/orders.html",
+      "needles": [
+        "<table>",
+        "class=\"filters\"",
+        "class=\"pager\""
+      ]
+    },
+    {
+      "topic": "layout",
+      "finding": "Dashboard summary, distribution meters and open-order queue",
+      "file": "templates/dashboard.html",
+      "needles": [
+        "class=\"overview\"",
+        "<meter",
+        "class=\"panel queue\""
+      ]
+    },
+    {
+      "topic": "navigation",
+      "finding": "Role-filtered links with active-page marker",
+      "file": "app.py",
+      "needles": [
+        "aria-current",
+        "if url == \"/new\" and user != \"buyer\""
+      ]
+    },
+    {
+      "topic": "responsive",
+      "finding": "Viewport metadata, wrap at narrow widths, scrollable order register",
+      "file": "static/base.css",
+      "needles": [
+        "@media (max-width:600px)"
+      ]
+    },
+    {
+      "topic": "businessBoundaries",
+      "finding": "Sessions, role checks, CSRF, validation, SQL write and state transition",
+      "file": "app.py",
+      "needles": [
+        "sessions.get(sid",
+        "csrf.encode()",
+        "UPDATE orders",
+        "INSERT INTO orders",
+        "user != \"buyer\""
+      ]
+    },
+    {
+      "topic": "tests",
+      "finding": "Persistent writes and independent role checks",
+      "file": "test_app.py",
+      "needles": [
+        "test_access_and_read_only_boundary",
+        "test_create_receive_replay_and_persistence",
+        "test_search_filter_sort_and_paging"
+      ]
+    },
+    {
+      "topic": "accessibility",
+      "finding": "Semantic table, caption, labeled filter form, keyboard-reachable scroll container",
+      "file": "templates/orders.html",
+      "needles": [
+        "<caption>",
+        "scope=\"col\"",
+        "tabindex=\"0\"",
+        "<label>"
+      ]
+    }
+  ],
+  "inferred": [
+    "CSS-only revisions can preserve server contracts if HTTP tests and browser regressions remain green."
+  ],
+  "unknown": [
+    "Production identity provider, deployment, real data volumes and other browser engines."
+  ],
+  "previewFiles": [
+    "templates/shell.html",
+    "templates/login.html",
+    "templates/new.html",
+    "templates/orders.html",
+    "templates/dashboard.html",
+    "templates/receive.html",
+    "static/base.css",
+    "static/dashboard.css",
+    "static/table.css",
+    "static/desk.js"
+  ],
+  "protected": [
+    "app.py",
+    "test_app.py",
+    "templates",
+    "static/desk.js"
+  ],
+  "surfaces": {
+    "static/base.css": {
+      "scope": "global",
+      "sha256": "1b5633e4802a1139481140c055c1b8efcd009f7c7ca5b3770054c6b845fac888"
+    },
+    "static/dashboard.css": {
+      "scope": "page:dashboard",
+      "selector": "main[data-page=\"dashboard\"]",
+      "sha256": "71b343cff86ad2a2b520eb51800a92acb09ef40f9ac32cd6f03e0e008c231676"
+    },
+    "static/table.css": {
+      "scope": "component:table",
+      "selector": ".order-list",
+      "sha256": "853d9e831de085769d44b8840a82d1fa26890786862e335691cb922509a3ec55"
+    }
+  },
+  "cases": {
+    "A": {
+      "scope": "global",
+      "operations": [],
+      "specification": "Use the existing v1 colors, type scale, spacing, compact controls and sidebar navigation. Stack the navigation above content on narrow screens.",
+      "risks": [
+        "All routes share the shell; check login, dashboard, ledger and creation form."
+      ],
+      "acceptance": [
+        "Changed type, canvas and navigation geometry",
+        "No whole-page overflow"
+      ],
+      "changes": [
+        {
+          "path": "static/base.css",
+          "category": "css-structure",
+          "rules": "global.css"
+        }
+      ]
+    },
+    "B": {
+      "scope": "page:dashboard",
+      "operations": [
+        {
+          "scope": "page:dashboard",
+          "param": "spacing",
+          "value": "airy"
+        }
+      ],
+      "specification": "Display both totals side by side. Place receiving status and the open-order action in a second row, then stack them on narrow screens.",
+      "risks": [
+        "Summary and queue must preserve their DOM reading order."
+      ],
+      "acceptance": [
+        "Dashboard geometry changes",
+        "Order register and its filter geometry remain identical"
+      ],
+      "changes": [
+        {
+          "path": "static/dashboard.css",
+          "category": "css-structure",
+          "rules": "dashboard.css"
+        }
+      ]
+    },
+    "C": {
+      "scope": "component:table",
+      "operations": [
+        {
+          "scope": "component:table",
+          "param": "table",
+          "value": "zebra"
+        }
+      ],
+      "specification": "Replace the cell grid with a striped ledger. Right-align counts, distinguish status and retain accessible row actions and horizontal scrolling.",
+      "risks": [
+        "Narrow viewports may require horizontal scrolling inside the table."
+      ],
+      "acceptance": [
+        "Dashboard and order filters remain identical",
+        "Sort, filter, search, pagination, create and receive still work"
+      ],
+      "changes": [
+        {
+          "path": "static/table.css",
+          "category": "css-structure",
+          "rules": "register.css"
+        }
+      ]
+    }
+  },
+  "testPlan": [
+    "WSGI role, CSRF, persistence, transition and replay assertions",
+    "Edge desktop, tablet and mobile geometry; real keyboard, forms and navigation",
+    "axe scan before and after; inspect screenshots",
+    "Exact rollback, repeat-apply and file ownership checks"
+  ]
+}

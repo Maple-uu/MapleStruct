@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "ade.design-brief/0.1",
+  "project": {
+    "name": "Meridian Ops",
+    "orgId": "synthetic-meridian-lab",
+    "version": "0.1.0",
+    "summary": "Operations console for a fictional research lab: procurement, tasks, schedule and spend analytics. All data synthetic."
+  },
+  "requirement": "Design a premium, minimal, professional management console with a dashboard, a dense but readable data table, a request form, a task calendar and spend analytics. Desktop-first, fully usable on tablet and phone.",
+  "audience": "lab members and administrators (fictional)",
+  "productType": "management-console",
+  "modules": [
+    "dashboard",
+    "data-table",
+    "form",
+    "calendar",
+    "data-visualization"
+  ],
+  "style": {
+    "keywords": [
+      "premium and quiet: neutral surfaces, one restrained accent",
+      "minimal: no decoration that does not carry information",
+      "professional: dense, aligned, tabular numbers",
+      "restrained motion"
+    ]
+  },
+  "brand": {
+    "primary_hex": "#3b5bdb"
+  },
+  "density": "comfortable",
+  "viewports": [
+    "390x844",
+    "768x1024",
+    "1440x900"
+  ],
+  "constraints": [
+    "WCAG 2.2 AA contrast for text and UI",
+    "no third-party fonts, images or icon sets shipped",
+    "framework-agnostic output (CSS custom properties)",
+    "no network requests at runtime"
+  ],
+  "appliedRules": [
+    "R-TABLE-01",
+    "R-TABLE-02",
+    "R-TABLE-03",
+    "R-TABLE-04",
+    "R-FORM-01",
+    "R-FORM-02",
+    "R-FORM-03",
+    "R-TYPE-01",
+    "R-TYPE-02",
+    "R-CHART-01",
+    "R-CHART-02",
+    "R-CHART-03"
+  ],
+  "inputs": [
+    "design/brief.json",
+    "design/preferences.json",
+    "design/references.json"
+  ],
+  "recommendation": {
+    "purposeTags": [
+      "internal-operations",
+      "procurement",
+      "daily-use",
+      "small-org"
+    ],
+    "audienceTags": [
+      "staff",
+      "admins",
+      "daily-use"
+    ],
+    "count": 4
+  }
+}

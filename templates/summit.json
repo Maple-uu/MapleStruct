@@ -1,0 +1,77 @@
+{
+  "templateId": "summit",
+  "name": "Summit Corporate",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Modern corporate: a dark collapsible sidebar, a 12-column dashboard grid where the chart leads, outlined cards with medium radius, bullet charts against targets, zebra tables and a sectioned form.",
+  "suitableFor": {
+    "purposes": [
+      "internal-operations",
+      "finance",
+      "reporting",
+      "procurement"
+    ],
+    "audiences": [
+      "staff",
+      "admins",
+      "daily-use"
+    ],
+    "modules": [
+      "dashboard",
+      "data-visualization",
+      "data-table",
+      "form"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#1f5f8b",
+    "neutral": "slate",
+    "font": "system-sans",
+    "heading_font": "geometric",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "medium",
+    "shadow": "subtle",
+    "density": "comfortable",
+    "nav": "collapsible",
+    "nav_style": "contrast",
+    "card": "outline",
+    "table": "zebra",
+    "chart": "gridded",
+    "icon": "regular",
+    "motion": "standard",
+    "layout": "grid",
+    "heading": "standard",
+    "button": "solid",
+    "badge": "outline",
+    "backdrop": "plain",
+    "table_layout": "standard",
+    "kpi_style": "stat",
+    "chart_style": "bullet",
+    "form_layout": "sectioned",
+    "calendar_view": "month"
+  },
+  "layout": "Dark sidebar that folds to icons; 12-column dashboard grid: figures, chart + upcoming, recent + periods.",
+  "components": "Outlined cards, geometric headings, outlined status labels, bullet charts with target ticks, zebra rows, sectioned form.",
+  "references": [
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "borrowed": "target marks and labelled axes"
+    },
+    {
+      "refId": "REF-CARBON-THEMES",
+      "borrowed": "contrast navigation over a light content area"
+    }
+  ],
+  "strengths": [
+    "Familiar and trustworthy for finance and management",
+    "Targets are visible on every chart"
+  ],
+  "limitations": [
+    "Conservative; little brand character",
+    "Grid order differs from reading order on wide screens"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

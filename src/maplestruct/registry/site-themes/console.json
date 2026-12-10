@@ -1,0 +1,73 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "console",
+ "order": 3,
+ "name": {
+  "zh": "夜间控制台",
+  "en": "Night console"
+ },
+ "summary": {
+  "zh": "深色、紧凑、信息密集：等宽大写小标题、琥珀色强调、带网格的图表。适合监控、调度和长时间盯屏的工作。",
+  "en": "Dark, compact and dense: monospaced caps labels, amber accent, gridded charts. For monitoring and long screen sessions."
+ },
+ "typeLabel": {
+  "zh": "标题等宽字体 · 正文等线（窄体拉丁）",
+  "en": "headings monospaced · text DengXian with a condensed Latin face"
+ },
+ "colorLabel": {
+  "zh": "深色 · 琥珀色强调",
+  "en": "dark · amber accent"
+ },
+ "basedOn": "command",
+ "fonts": {
+  "body": [
+   "Bahnschrift",
+   "Segoe UI",
+   "DengXian",
+   "等线",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Cascadia Code",
+   "Consolas",
+   "DengXian",
+   "等线",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "monospace"
+  ]
+ },
+ "params": {
+  "theme": "dark",
+  "accent": "#f59f00",
+  "neutral": "zinc",
+  "font": "condensed",
+  "heading_font": "mono",
+  "font_size": 13,
+  "spacing": "tight",
+  "radius": "small",
+  "shadow": "none",
+  "density": "compact",
+  "nav": "hybrid",
+  "nav_style": "contrast",
+  "card": "tinted",
+  "table": "lines",
+  "chart": "gridded",
+  "icon": "regular",
+  "motion": "reduced",
+  "layout": "grid",
+  "heading": "caps",
+  "button": "solid",
+  "badge": "tag",
+  "backdrop": "plain",
+  "table_layout": "split",
+  "kpi_style": "trend",
+  "chart_style": "bars",
+  "form_layout": "inline",
+  "calendar_view": "split"
+ }
+}

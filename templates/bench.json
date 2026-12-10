@@ -1,0 +1,77 @@
+{
+  "templateId": "bench",
+  "name": "Lab Notebook",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Scientific workspace: docked panels on a quiet grey page, serif section headings over a sans text face, a spreadsheet grid table, dot-plot charts with target ticks, progress meters on figures and a mini-month calendar beside the agenda.",
+  "suitableFor": {
+    "purposes": [
+      "research-lab",
+      "reporting",
+      "data-heavy",
+      "internal-operations"
+    ],
+    "audiences": [
+      "staff",
+      "analysts",
+      "power-users"
+    ],
+    "modules": [
+      "data-table",
+      "data-visualization",
+      "calendar",
+      "form"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#0b7285",
+    "neutral": "gray",
+    "font": "system-sans",
+    "heading_font": "serif",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "small",
+    "shadow": "none",
+    "density": "compact",
+    "nav": "sidebar",
+    "nav_style": "line",
+    "card": "outline",
+    "table": "zebra",
+    "chart": "gridded",
+    "icon": "thin",
+    "motion": "reduced",
+    "layout": "panels",
+    "heading": "standard",
+    "button": "outline",
+    "badge": "outline",
+    "backdrop": "plain",
+    "table_layout": "grid",
+    "kpi_style": "meter",
+    "chart_style": "lollipop",
+    "form_layout": "sectioned",
+    "calendar_view": "split"
+  },
+  "layout": "Sidebar with an underline marker; full-width docked panels with header strips; figures joined in a strip of cells.",
+  "components": "Serif panel headings, spreadsheet table with zebra rows, dot plots with target ticks, outlined status labels, sectioned form.",
+  "references": [
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "borrowed": "labelled axes and target marks"
+    },
+    {
+      "refId": "REF-GOVUK-TYPE",
+      "borrowed": "readable line length and type rhythm for long text"
+    }
+  ],
+  "strengths": [
+    "Precise and calm; figures and tables read like a lab record",
+    "Dot plots show small differences clearly"
+  ],
+  "limitations": [
+    "Looks austere for client-facing work",
+    "Serif headings depend on installed fonts (Georgia/Cambria)"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

@@ -1,0 +1,74 @@
+{
+  "templateId": "pebble",
+  "name": "Pebble App",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Consumer-style app: centred pill tabs, one generous column, floating rounded cards on a soft glow, heavy headings, card-per-row lists, progress meters, dot-and-stem charts, a focused form and an agenda calendar.",
+  "suitableFor": {
+    "purposes": [
+      "consumer",
+      "occasional-use",
+      "small-org",
+      "brand-forward",
+      "events"
+    ],
+    "audiences": [
+      "public",
+      "occasional-use",
+      "mixed-skill",
+      "clients"
+    ],
+    "modules": [
+      "dashboard",
+      "form",
+      "calendar"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#c2255c",
+    "neutral": "stone",
+    "font": "geometric",
+    "heading_font": "same",
+    "font_size": 15,
+    "spacing": "airy",
+    "radius": "large",
+    "shadow": "elevated",
+    "density": "spacious",
+    "nav": "tabs",
+    "nav_style": "accent",
+    "card": "floating",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "bold",
+    "motion": "expressive",
+    "layout": "stack",
+    "heading": "heavy",
+    "button": "pill",
+    "badge": "soft",
+    "backdrop": "glow",
+    "table_layout": "cards",
+    "kpi_style": "meter",
+    "chart_style": "lollipop",
+    "form_layout": "focused",
+    "calendar_view": "agenda"
+  },
+  "layout": "Pages as pill tabs in an accent header; one centred column; everything in sequence.",
+  "components": "Floating large-radius cards, heavy geometric headings, each record as its own card, progress meters, focused form.",
+  "references": [
+    {
+      "refId": "REF-GOVUK-QUESTIONS",
+      "borrowed": "one clear task per screen for occasional users"
+    }
+  ],
+  "strengths": [
+    "Very approachable; works the same on phone and desktop",
+    "Large touch targets"
+  ],
+  "limitations": [
+    "Shows the least data per screen",
+    "Expressive motion should be reduced for some users (honours reduced-motion)"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

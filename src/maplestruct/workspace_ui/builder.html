@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MapleStruct</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/ui/maplestruct.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ui/builder.css">
+</head>
+<body>
+  <header id="top"></header>
+  <div id="bars"></div>
+  <div id="main">
+    <aside id="left"></aside>
+    <div id="stagewrap">
+      <section id="stage" aria-label="画布 / Canvas">
+        <div id="paper"><iframe id="frame" title="画布 / Canvas" tabindex="0"></iframe></div>
+      </section>
+    </div>
+    <aside id="right"><div id="rtabs"></div><div id="props"></div><div id="ai" hidden></div></aside>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+  <noscript>This page needs JavaScript.</noscript>
+  <script src="/p/site/icons.js"></script>
+  <script src="/ui/site-render.js"></script>
+  <script src="/ui/builder-core.js"></script>
+  <script src="/ui/builder-props.js"></script>
+  <script src="/ui/builder-ai.js"></script>
+  <script src="/ui/builder.js"></script>
+</body>
+</html>

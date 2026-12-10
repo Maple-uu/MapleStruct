@@ -1,0 +1,656 @@
+{
+ "schema": "ade.design-session/0.1",
+ "context": {
+  "user": "demo-user",
+  "org": "synthetic-meridian-lab",
+  "project": "meridian-ops"
+ },
+ "paths": {
+  "design": "../design",
+  "templates": "../../../templates",
+  "designSystem": "../design-system",
+  "site": "../site",
+  "gallery": "../gallery",
+  "studio": "../studio",
+  "shots": "../screenshots/candidates"
+ },
+ "candidates": [
+  {
+   "candidateId": "meridian",
+   "templateId": "meridian",
+   "name": "Meridian Studio",
+   "rank": 1,
+   "score": 1.0,
+   "features": {
+    "purpose": 1.0,
+    "audience": 1.0,
+    "modules": 1.0,
+    "prefs": 1.0
+   },
+   "mmr": 1.0,
+   "minDistance": 1.0,
+   "brandAdjusted": [],
+   "params": {
+    "layout": "cards",
+    "theme": "light",
+    "nav": "sidebar",
+    "nav_style": "soft",
+    "card": "raised",
+    "heading": "standard",
+    "button": "solid",
+    "badge": "soft",
+    "backdrop": "plain",
+    "accent": "#3b5bdb",
+    "neutral": "slate",
+    "font": "system-sans",
+    "heading_font": "same",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "small",
+    "shadow": "subtle",
+    "density": "compact",
+    "table": "lines",
+    "chart": "gridded",
+    "icon": "regular",
+    "motion": "reduced",
+    "table_layout": "standard",
+    "kpi_style": "stat",
+    "chart_style": "bars",
+    "form_layout": "split",
+    "calendar_view": "month"
+   }
+  },
+  {
+   "candidateId": "ledger",
+   "templateId": "ledger",
+   "name": "Ledger Swiss Grid",
+   "rank": 2,
+   "score": 0.679,
+   "features": {
+    "purpose": 0.75,
+    "audience": 0.667,
+    "modules": 0.6,
+    "prefs": 0.667
+   },
+   "mmr": 0.677,
+   "minDistance": 0.672,
+   "brandAdjusted": [],
+   "params": {
+    "layout": "panels",
+    "theme": "light",
+    "nav": "sidebar",
+    "nav_style": "contrast",
+    "card": "outline",
+    "heading": "caps",
+    "button": "solid",
+    "badge": "tag",
+    "backdrop": "plain",
+    "accent": "#1864ab",
+    "neutral": "gray",
+    "font": "condensed",
+    "heading_font": "same",
+    "font_size": 14,
+    "spacing": "tight",
+    "radius": "none",
+    "shadow": "none",
+    "density": "compact",
+    "table": "zebra",
+    "chart": "bold",
+    "icon": "regular",
+    "motion": "reduced",
+    "table_layout": "grid",
+    "kpi_style": "strip",
+    "chart_style": "bars",
+    "form_layout": "inline",
+    "calendar_view": "timeline"
+   }
+  },
+  {
+   "candidateId": "workbench",
+   "templateId": "workbench",
+   "name": "Workbench Minimal",
+   "rank": 3,
+   "score": 0.708,
+   "features": {
+    "purpose": 0.5,
+    "audience": 0.667,
+    "modules": 0.8,
+    "prefs": 1.0
+   },
+   "mmr": 0.675,
+   "minDistance": 0.597,
+   "brandAdjusted": [],
+   "params": {
+    "layout": "workspace",
+    "theme": "light",
+    "nav": "collapsible",
+    "nav_style": "soft",
+    "card": "outline",
+    "heading": "standard",
+    "button": "outline",
+    "badge": "dot",
+    "backdrop": "plain",
+    "accent": "#4c5fd5",
+    "neutral": "zinc",
+    "font": "system-sans",
+    "heading_font": "same",
+    "font_size": 13,
+    "spacing": "tight",
+    "radius": "small",
+    "shadow": "none",
+    "density": "compact",
+    "table": "lines",
+    "chart": "clean",
+    "icon": "thin",
+    "motion": "reduced",
+    "table_layout": "split",
+    "kpi_style": "strip",
+    "chart_style": "lollipop",
+    "form_layout": "inline",
+    "calendar_view": "split"
+   }
+  },
+  {
+   "candidateId": "summit",
+   "templateId": "summit",
+   "name": "Summit Corporate",
+   "rank": 4,
+   "score": 0.575,
+   "features": {
+    "purpose": 0.5,
+    "audience": 1.0,
+    "modules": 0.8,
+    "prefs": 0.0
+   },
+   "mmr": 0.564,
+   "minDistance": 0.537,
+   "brandAdjusted": [],
+   "params": {
+    "layout": "grid",
+    "theme": "light",
+    "nav": "collapsible",
+    "nav_style": "contrast",
+    "card": "outline",
+    "heading": "standard",
+    "button": "solid",
+    "badge": "outline",
+    "backdrop": "plain",
+    "accent": "#1f5f8b",
+    "neutral": "slate",
+    "font": "system-sans",
+    "heading_font": "geometric",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "medium",
+    "shadow": "subtle",
+    "density": "comfortable",
+    "table": "zebra",
+    "chart": "gridded",
+    "icon": "regular",
+    "motion": "standard",
+    "table_layout": "standard",
+    "kpi_style": "stat",
+    "chart_style": "bullet",
+    "form_layout": "sectioned",
+    "calendar_view": "month"
+   }
+  },
+  {
+   "candidateId": "mosaic",
+   "templateId": "mosaic",
+   "name": "Mosaic Bento",
+   "rank": 5,
+   "score": 0.354,
+   "features": {
+    "purpose": 0.25,
+    "audience": 0.333,
+    "modules": 0.8,
+    "prefs": 0.0
+   },
+   "mmr": 0.461,
+   "minDistance": 0.709,
+   "brandAdjusted": [],
+   "params": {
+    "layout": "bento",
+    "theme": "light",
+    "nav": "tabs",
+    "nav_style": "soft",
+    "card": "tinted",
+    "heading": "display",
+    "button": "solid",
+    "badge": "dot",
+    "backdrop": "plain",
+    "accent": "#d9480f",
+    "neutral": "sand",
+    "font": "humanist",
+    "heading_font": "geometric",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "large",
+    "shadow": "none",
+    "density": "comfortable",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "regular",
+    "motion": "standard",
+    "table_layout": "split",
+    "kpi_style": "trend",
+    "chart_style": "bars",
+    "form_layout": "focused",
+    "calendar_view": "agenda"
+   }
+  },
+  {
+   "candidateId": "pebble",
+   "templateId": "pebble",
+   "name": "Pebble App",
+   "rank": 6,
+   "score": 0.237,
+   "features": {
+    "purpose": 0.25,
+    "audience": 0.0,
+    "modules": 0.6,
+    "prefs": 0.0
+   },
+   "mmr": 0.39,
+   "minDistance": 0.746,
+   "brandAdjusted": [],
+   "params": {
+    "layout": "stack",
+    "theme": "light",
+    "nav": "tabs",
+    "nav_style": "accent",
+    "card": "floating",
+    "heading": "heavy",
+    "button": "pill",
+    "badge": "soft",
+    "backdrop": "glow",
+    "accent": "#c2255c",
+    "neutral": "stone",
+    "font": "geometric",
+    "heading_font": "same",
+    "font_size": 15,
+    "spacing": "airy",
+    "radius": "large",
+    "shadow": "elevated",
+    "density": "spacious",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "bold",
+    "motion": "expressive",
+    "table_layout": "cards",
+    "kpi_style": "meter",
+    "chart_style": "lollipop",
+    "form_layout": "focused",
+    "calendar_view": "agenda"
+   }
+  }
+ ],
+ "notRecommended": [
+  {
+   "templateId": "harbor",
+   "score": 0.733,
+   "mmr": 0.674,
+   "minDistance": 0.537,
+   "reason": "same page composition as a chosen candidate (workspace); compositions not yet shown came first"
+  },
+  {
+   "templateId": "bench",
+   "score": 0.554,
+   "mmr": 0.533,
+   "minDistance": 0.485,
+   "reason": "same page composition as a chosen candidate (panels); compositions not yet shown came first"
+  },
+  {
+   "templateId": "command",
+   "score": 0.554,
+   "mmr": 0.524,
+   "minDistance": 0.455,
+   "reason": "same page composition as a chosen candidate (grid); compositions not yet shown came first"
+  },
+  {
+   "templateId": "quiet",
+   "score": 0.354,
+   "mmr": 0.445,
+   "minDistance": 0.657,
+   "reason": "same page composition as a chosen candidate (cards); compositions not yet shown came first"
+  },
+  {
+   "templateId": "civic",
+   "score": 0.304,
+   "mmr": 0.363,
+   "minDistance": 0.5,
+   "reason": "same page composition as a chosen candidate (stack); compositions not yet shown came first"
+  },
+  {
+   "templateId": "poster",
+   "score": 0.304,
+   "mmr": 0.399,
+   "minDistance": 0.619,
+   "reason": "same page composition as a chosen candidate (cards); compositions not yet shown came first"
+  },
+  {
+   "templateId": "atelier",
+   "score": 0.237,
+   "mmr": 0.356,
+   "minDistance": 0.634,
+   "reason": "count reached; its relevance+diversity value 0.356 is below the last pick (0.39) because it shares many parameters with an earlier pick"
+  },
+  {
+   "templateId": "nocturne",
+   "score": 0.237,
+   "mmr": 0.336,
+   "minDistance": 0.567,
+   "reason": "same page composition as a chosen candidate (bento); compositions not yet shown came first"
+  }
+ ],
+ "versions": [
+  {
+   "versionId": "v1",
+   "parent": null,
+   "status": "approved",
+   "config": {
+    "template": "meridian",
+    "global": {
+     "theme": "light",
+     "accent": "#3b5bdb",
+     "neutral": "slate",
+     "font": "system-sans",
+     "heading_font": "same",
+     "font_size": 14,
+     "spacing": "normal",
+     "radius": "small",
+     "shadow": "subtle",
+     "density": "compact",
+     "nav": "sidebar",
+     "card": "raised",
+     "table": "lines",
+     "chart": "gridded",
+     "icon": "regular",
+     "motion": "reduced"
+    },
+    "pages": {},
+    "components": {}
+   },
+   "sha256": "0e93ce0ef3fe3f14fad6fb4949dd621d808d4a692eb4afc75cf2ab69c543c2a1",
+   "changeId": "C-001",
+   "kind": "select",
+   "ops": [
+    {
+     "select": "meridian",
+     "take": []
+    }
+   ],
+   "approvedBy": "import:phase-02-baseline",
+   "userConfirmed": false,
+   "approvedAt": "2026-12-05T23:24:21",
+   "note": "Imported Phase 02 design as v1; NOT a user decision"
+  }
+ ],
+ "head": "v1",
+ "redo": [],
+ "pending": null,
+ "locks": [],
+ "brandLocks": [],
+ "log": [
+  {
+   "at": "2026-12-05T23:24:21",
+   "action": "init",
+   "candidates": [
+    "meridian",
+    "ledger",
+    "atelier",
+    "nocturne"
+   ],
+   "prefs": {
+    "density": "compact",
+    "radius": "small",
+    "motion": "reduced",
+    "summary_layout": "horizontal"
+   }
+  },
+  {
+   "at": "2026-12-05T23:24:21",
+   "action": "propose",
+   "changeId": "C-001",
+   "kind": "select",
+   "source": "cli",
+   "changes": 17
+  },
+  {
+   "at": "2026-12-05T23:24:21",
+   "action": "accept",
+   "versionId": "v1",
+   "changeId": "C-001",
+   "by": "import:phase-02-baseline"
+  },
+  {
+   "at": "2026-12-05T23:24:21",
+   "action": "generate",
+   "candidateId": "gen-1",
+   "minDistance": 0.75
+  },
+  {
+   "at": "2026-12-05T23:24:30",
+   "action": "propose",
+   "changeId": "C-002",
+   "kind": "change",
+   "source": "nl",
+   "changes": 2
+  },
+  {
+   "at": "2026-12-06T21:51:19",
+   "action": "recommend",
+   "previous": [
+    "meridian",
+    "ledger",
+    "atelier",
+    "nocturne",
+    "gen-1"
+   ],
+   "candidates": [
+    "meridian",
+    "ledger",
+    "nocturne",
+    "atelier",
+    "poster",
+    "civic"
+   ],
+   "prefs": {
+    "density": "compact",
+    "radius": "small",
+    "motion": "reduced",
+    "summary_layout": "horizontal"
+   }
+  },
+  {
+   "at": "2026-12-06T21:51:19",
+   "action": "generate",
+   "candidateId": "gen-2",
+   "minDistance": 0.741
+  },
+  {
+   "at": "2026-12-07T00:52:30",
+   "action": "reject",
+   "changeId": "C-002",
+   "by": "user (Phase 03.2 instruction, 2026-12-07; recorded by Claude Code)",
+   "reason": "Functional-test proposal created by the agent; rejected by the user. Not the user's design preference.",
+   "excludeFromLearning": true
+  },
+  {
+   "at": "2026-12-07T00:52:31",
+   "action": "annotate",
+   "versionId": "v1",
+   "by": "user (Phase 03.2 instruction, 2026-12-07; recorded by Claude Code)",
+   "decision": "retain-as-working-baseline"
+  },
+  {
+   "at": "2026-12-07T17:15:36",
+   "action": "recommend",
+   "previous": [
+    "meridian",
+    "ledger",
+    "nocturne",
+    "atelier",
+    "poster",
+    "civic",
+    "gen-2"
+   ],
+   "candidates": [
+    "meridian",
+    "ledger",
+    "workbench",
+    "harbor",
+    "summit",
+    "bench"
+   ],
+   "prefs": {
+    "density": "compact",
+    "radius": "small",
+    "motion": "reduced",
+    "summary_layout": "horizontal"
+   }
+  },
+  {
+   "at": "2026-12-07T17:16:38",
+   "action": "recommend",
+   "previous": [
+    "meridian",
+    "ledger",
+    "workbench",
+    "harbor",
+    "summit",
+    "bench"
+   ],
+   "candidates": [
+    "meridian",
+    "ledger",
+    "workbench",
+    "summit",
+    "mosaic",
+    "pebble"
+   ],
+   "prefs": {
+    "density": "compact",
+    "radius": "small",
+    "motion": "reduced",
+    "summary_layout": "horizontal"
+   }
+  },
+  {
+   "at": "2026-12-07T17:24:01",
+   "action": "recommend",
+   "previous": [
+    "meridian",
+    "ledger",
+    "workbench",
+    "summit",
+    "mosaic",
+    "pebble"
+   ],
+   "candidates": [
+    "meridian",
+    "ledger",
+    "workbench",
+    "summit",
+    "mosaic",
+    "pebble"
+   ],
+   "prefs": {
+    "density": "compact",
+    "radius": "small",
+    "motion": "reduced",
+    "summary_layout": "horizontal"
+   }
+  }
+ ],
+ "counters": {
+  "version": 1,
+  "change": 2,
+  "lock": 0,
+  "generated": 2
+ },
+ "rejected": [
+  {
+   "changeId": "C-002",
+   "kind": "change",
+   "base": "v1",
+   "ops": [
+    {
+     "scope": "page:orders",
+     "param": "table",
+     "value": "zebra"
+    },
+    {
+     "scope": "page:orders",
+     "param": "density",
+     "value": "comfortable"
+    }
+   ],
+   "config": {
+    "template": "meridian",
+    "global": {
+     "theme": "light",
+     "accent": "#3b5bdb",
+     "neutral": "slate",
+     "font": "system-sans",
+     "heading_font": "same",
+     "font_size": 14,
+     "spacing": "normal",
+     "radius": "small",
+     "shadow": "subtle",
+     "density": "compact",
+     "nav": "sidebar",
+     "card": "raised",
+     "table": "lines",
+     "chart": "gridded",
+     "icon": "regular",
+     "motion": "reduced"
+    },
+    "pages": {
+     "orders": {
+      "table": "zebra",
+      "density": "comfortable"
+     }
+    },
+    "components": {}
+   },
+   "diff": [
+    {
+     "scope": "page:orders",
+     "param": "density",
+     "from": "compact",
+     "to": "comfortable"
+    },
+    {
+     "scope": "page:orders",
+     "param": "table",
+     "from": "lines",
+     "to": "zebra"
+    }
+   ],
+   "source": "nl",
+   "note": "Demo proposal by the agent for user review (not accepted)",
+   "createdAt": "2026-12-05T23:24:30",
+   "contrastMin": 3.07,
+   "nl": {
+    "text": "On the orders page use zebra stripes and comfortable rows",
+    "notes": []
+   },
+   "rejectedBy": "user (Phase 03.2 instruction, 2026-12-07; recorded by Claude Code)",
+   "rejectedAt": "2026-12-07T00:52:30",
+   "reason": "Functional-test proposal created by the agent; rejected by the user. Not the user's design preference.",
+   "excludeFromLearning": true
+  }
+ ],
+ "versionNotes": [
+  {
+   "versionId": "v1",
+   "at": "2026-12-07T00:52:31",
+   "by": "user (Phase 03.2 instruction, 2026-12-07; recorded by Claude Code)",
+   "decision": "retain-as-working-baseline",
+   "note": "User reviewed Phase 03.1 and chose to keep v1 (imported Phase 02 baseline) as the working baseline. It is NOT confirmed as the user's final design; final visual review is scheduled before the GitHub release.",
+   "userConfirmed": false
+  }
+ ]
+}

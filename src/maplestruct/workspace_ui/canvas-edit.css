@@ -1,0 +1,51 @@
+/* MapleStruct builder: editing aids drawn inside the canvas (only loaded with ?embed=builder, never part of a preview or export).
+   --ovz is 1 / zoom, so handles and labels keep their size however far the canvas is zoomed out. */
+#ade-ovl { position: absolute; left: 0; top: 0; width: 100%; height: 0; z-index: 2147483000; pointer-events: none; --ovz: 1;
+  font: 12px/1.35 system-ui, "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+#ade-ovl[hidden] { display: none; }
+#ade-ovl > * { position: absolute; box-sizing: border-box; }
+#ade-ovl .o-box { border: calc(2px * var(--ovz)) solid #2563eb; border-radius: 3px; }
+#ade-ovl .o-box.deco { border-color: #7c3aed; }
+#ade-ovl .o-box.locked { border-color: #b45309; border-style: dashed; }
+#ade-ovl .o-union { border: calc(1px * var(--ovz)) dashed #2563eb; }
+#ade-ovl .o-hover { outline: calc(1px * var(--ovz)) solid rgba(37, 99, 235, 0.55); outline-offset: 0; border-radius: 3px; }
+#ade-ovl .o-sec { outline: calc(1.5px * var(--ovz)) dashed #7c3aed; outline-offset: calc(4px * var(--ovz)); border-radius: 4px; }
+#ade-ovl .o-sec.soft { outline-color: rgba(124, 58, 237, 0.4); }
+#ade-ovl .o-h { width: calc(11px * var(--ovz)); height: calc(11px * var(--ovz)); margin: calc(-5.5px * var(--ovz)) 0 0 calc(-5.5px * var(--ovz));
+  background: #fff; border: calc(2px * var(--ovz)) solid #2563eb; border-radius: 2px; pointer-events: auto; touch-action: none; }
+#ade-ovl .o-h[data-h="n"], #ade-ovl .o-h[data-h="s"] { cursor: ns-resize; }
+#ade-ovl .o-h[data-h="e"], #ade-ovl .o-h[data-h="w"] { cursor: ew-resize; }
+#ade-ovl .o-h[data-h="nw"], #ade-ovl .o-h[data-h="se"] { cursor: nwse-resize; }
+#ade-ovl .o-h[data-h="ne"], #ade-ovl .o-h[data-h="sw"] { cursor: nesw-resize; }
+#ade-ovl .o-tag { transform: translateY(-100%) scale(var(--ovz)); transform-origin: 0 100%; background: #2563eb; color: #fff; padding: 2px 7px;
+  border-radius: 4px 4px 0 0; white-space: nowrap; display: flex; gap: 6px; align-items: center; max-width: none; }
+#ade-ovl .o-tag.deco { background: #7c3aed; }
+#ade-ovl .o-tag.locked { background: #b45309; }
+#ade-ovl .o-tag.sec { background: #7c3aed; pointer-events: auto; padding: 1px 3px 1px 8px; }
+#ade-ovl .o-tag.sec button { all: unset; cursor: pointer; padding: 0 5px; border-radius: 3px; line-height: 20px; min-width: 14px; text-align: center; }
+#ade-ovl .o-tag.sec button:hover, #ade-ovl .o-tag.sec button:focus-visible { background: rgba(255, 255, 255, 0.25); }
+#ade-ovl .o-ghost { background: rgba(37, 99, 235, 0.1); border: calc(2px * var(--ovz)) dashed #2563eb; border-radius: 6px; }
+#ade-ovl .o-ghost.ins { background: rgba(22, 163, 74, 0.12); border-color: #16a34a; }
+#ade-ovl .o-cols { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); }
+#ade-ovl .o-cols i { background: rgba(124, 58, 237, 0.07); }
+#ade-ovl .o-guide { background: #e11d48; }
+#ade-ovl .o-marq { border: calc(1px * var(--ovz)) solid #2563eb; background: rgba(37, 99, 235, 0.08); }
+#ade-ovl .o-size { transform: scale(var(--ovz)); transform-origin: 0 0; background: #111827; color: #fff; padding: 1px 6px; border-radius: 4px; white-space: nowrap; }
+#ade-ovl .o-flash { border: calc(3px * var(--ovz)) solid #16a34a; border-radius: 6px; animation: ade-flash 1.2s ease-out forwards !important; }
+@keyframes ade-flash { from { opacity: 1; } to { opacity: 0; } }
+html.ade-canvas-edit #app { user-select: none; -webkit-user-select: none; }
+html.ade-canvas-edit [contenteditable] { user-select: text; -webkit-user-select: text; }
+html.ade-canvas-edit .ade-blk { cursor: move; }
+html.ade-canvas-edit .ade-blk * { cursor: inherit; }
+html.ade-canvas-edit .ade-blk [data-edit]:hover, html.ade-canvas-edit .sidebar [data-edit]:hover, html.ade-canvas-edit .appbar [data-edit]:hover {
+  outline: 1px dashed rgba(37, 99, 235, 0.6); outline-offset: 2px; cursor: text; }
+html.ade-canvas-edit .ade-blk.o-dragging { opacity: 0.4; }
+html.ade-canvas-edit .ade-sec:hover { box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.18); }
+html.ade-canvas-edit .ade-hidden-chip { cursor: pointer; }
+html.ade-canvas-edit .nav a { cursor: pointer; }
+
+/* D-111: while designing, what the previewed role cannot see stays in place, faded and labelled */
+.ade-role-out { position: relative; }
+.ade-role-out > * { opacity: 0.35; }
+.ade-role-out::after { content: attr(data-role-note); position: absolute; top: 4px; right: 4px; z-index: 3; font: 600 11px/1.6 system-ui, "Microsoft YaHei UI", sans-serif;
+  color: #5b21b6; background: #f5f3ff; border: 1px solid #c4b5fd; border-radius: 999px; padding: 0 8px; pointer-events: none; }

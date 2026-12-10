@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# optional browser tools (install with: cd tools/js && npm ci --ignore-scripts)
+tools/js/node_modules/
+
+# build and check output
+dist/
+.sandbox/
+checks/results/
+*.zip
+
+# personal data: drafts, AI conversations and settings of a design session, preference stores, local config
+**/design-session/workspace/
+.ade-data/
+.ade/
+.maplestruct/
+
+# data of exported apps run from here, databases, logs and local secrets
+private/
+*.sqlite3
+*.sqlite
+*.db
+*.log
+.env
+.env.*
+
+# private keys (the TLS test fixture is generated locally, see tests/fixtures/tls/README.md)
+*.key
+*.pem
+
+*.tmp

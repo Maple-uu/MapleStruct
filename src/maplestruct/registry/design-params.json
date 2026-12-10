@@ -1,0 +1,1402 @@
+{
+ "schema": "ade.param-registry",
+ "schemaVersion": 1,
+ "registryVersion": 1,
+ "note": "Single source of truth for ADE design parameters (Phase 03.2, D-051). Python (params.py, theme.py), the JS engine (studio/engine.js via studio state), Studio controls, Gallery tables, NL parsing, preferences and locks all read this file. css.mode: engine = derived by the theme engine using the tables here (code in theme.py + engine.js, parity-tested); map/value = generic, no code needed. Add a parameter by appending an entry; see ARCHITECTURE.md › Parameter registry.",
+ "scopes": {
+  "page": [
+   "dashboard",
+   "orders",
+   "request",
+   "schedule",
+   "analytics"
+  ],
+  "component": [
+   "nav",
+   "kpi",
+   "card",
+   "table",
+   "form",
+   "calendar",
+   "chart"
+  ]
+ },
+ "legacyKeys": {
+  "accent_hex": {
+   "param": "accent"
+  },
+  "table_zebra": {
+   "param": "table",
+   "map": {
+    "true": "zebra",
+    "false": "lines"
+   }
+  }
+ },
+ "migrations": [],
+ "params": [
+  {
+   "id": "layout",
+   "label": "Page composition",
+   "type": "enum",
+   "values": [
+    "cards",
+    "editorial",
+    "panels",
+    "bento",
+    "stack",
+    "workspace",
+    "grid"
+   ],
+   "default": "cards",
+   "scopes": [
+    "global"
+   ],
+   "group": "structure",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 4,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "cards": 1280,
+     "editorial": 1120,
+     "panels": 1680,
+     "bento": 1280,
+     "stack": 880,
+     "workspace": 1600,
+     "grid": 1360
+    }
+   },
+   "renderer": {
+    "adapter": "page-composition",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js#applyLayout (reads --ade-layout, sets .app[data-layout])",
+     "examples/admin-demo/site/app.css (.app[data-layout=…] rules)"
+    ],
+    "note": "Phase 08: workspace = working column + inspector column; grid = 12-column dashboard grid where the chart leads."
+   },
+   "since": 1,
+   "layer": "layout"
+  },
+  {
+   "id": "theme",
+   "label": "Light / dark theme",
+   "type": "enum",
+   "values": [
+    "light",
+    "dark"
+   ],
+   "default": "light",
+   "scopes": [
+    "global"
+   ],
+   "group": "colour",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 2.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine"
+   },
+   "a11y": "palette derived per theme; every text/UI pair passes the WCAG 2.2 AA gate or compile fails",
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "nav",
+   "label": "Navigation layout",
+   "type": "enum",
+   "values": [
+    "sidebar",
+    "topbar",
+    "rail",
+    "hybrid",
+    "collapsible",
+    "tabs"
+   ],
+   "default": "sidebar",
+   "scopes": [
+    "global"
+   ],
+   "group": "structure",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 2,
+   "lockable": true,
+   "css": {
+    "mode": "engine"
+   },
+   "renderer": {
+    "adapter": "navigation-layout",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js (reads --ade-layout-nav)",
+     "examples/admin-demo/site/app.css"
+    ],
+    "note": "Phase 08: hybrid = header bar (brand, global search, notifications) + page sidebar; collapsible = sidebar that folds to an icon rail; tabs = centred segmented page tabs."
+   },
+   "since": 1,
+   "layer": "layout"
+  },
+  {
+   "id": "nav_style",
+   "label": "Navigation colouring",
+   "type": "enum",
+   "values": [
+    "soft",
+    "line",
+    "contrast",
+    "accent"
+   ],
+   "default": "soft",
+   "scopes": [
+    "global"
+   ],
+   "group": "structure",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 2,
+   "lockable": true,
+   "css": {
+    "mode": "engine"
+   },
+   "a11y": "navigation text pairs are contrast-checked",
+   "since": 1,
+   "layer": "layout"
+  },
+  {
+   "id": "card",
+   "label": "Container style",
+   "type": "enum",
+   "values": [
+    "outline",
+    "raised",
+    "floating",
+    "flat",
+    "tinted",
+    "brutal"
+   ],
+   "default": "raised",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "structure",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 3,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "outline": [
+      "var(--ade-color-border)",
+      "none",
+      "var(--ade-color-surface)",
+      "1px",
+      "var(--ade-space-20)",
+      "var(--ade-radius-md)"
+     ],
+     "raised": [
+      "var(--ade-color-border)",
+      "var(--ade-shadow-sm)",
+      "var(--ade-color-surface)",
+      "1px",
+      "var(--ade-space-20)",
+      "var(--ade-radius-md)"
+     ],
+     "floating": [
+      "transparent",
+      "var(--ade-shadow-md)",
+      "var(--ade-color-surface)",
+      "1px",
+      "var(--ade-space-20)",
+      "var(--ade-radius-md)"
+     ],
+     "flat": [
+      "var(--ade-color-fg)",
+      "none",
+      "transparent",
+      "1px 0 0",
+      "0px",
+      "0px"
+     ],
+     "tinted": [
+      "transparent",
+      "none",
+      "var(--ade-color-surface-subtle)",
+      "1px",
+      "var(--ade-space-20)",
+      "var(--ade-radius-md)"
+     ],
+     "brutal": [
+      "var(--ade-color-fg)",
+      "4px 4px 0 var(--ade-color-fg)",
+      "var(--ade-color-surface)",
+      "2px",
+      "var(--ade-space-20)",
+      "var(--ade-radius-md)"
+     ]
+    },
+    "fields": [
+     "border-color",
+     "shadow",
+     "bg",
+     "border-width",
+     "pad-x",
+     "radius"
+    ]
+   },
+   "since": 1,
+   "layer": "component"
+  },
+  {
+   "id": "heading",
+   "label": "Heading style",
+   "type": "enum",
+   "values": [
+    "standard",
+    "display",
+    "caps",
+    "heavy"
+   ],
+   "default": "standard",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "typography",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 2,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "standard": [
+      "var(--ade-text-xl)",
+      600,
+      "-0.01em",
+      "none",
+      "var(--ade-text-lg)",
+      600,
+      "0em",
+      "none",
+      "none",
+      "0em",
+      "var(--ade-text-2xl)",
+      600
+     ],
+     "display": [
+      2.5714285714285716,
+      400,
+      "-0.02em",
+      "none",
+      "var(--ade-text-xl)",
+      400,
+      "-0.01em",
+      "none",
+      "none",
+      "0em",
+      2.5714285714285716,
+      400
+     ],
+     "caps": [
+      "var(--ade-text-xl)",
+      700,
+      "0.04em",
+      "uppercase",
+      "var(--ade-text-xs)",
+      700,
+      "0.08em",
+      "uppercase",
+      "uppercase",
+      "0.06em",
+      "var(--ade-text-2xl)",
+      600
+     ],
+     "heavy": [
+      2.2857142857142856,
+      800,
+      "-0.03em",
+      "none",
+      "var(--ade-text-lg)",
+      800,
+      "-0.01em",
+      "none",
+      "none",
+      "0em",
+      2.2857142857142856,
+      800
+     ]
+    },
+    "fields": [
+     "h1-size",
+     "h1-weight",
+     "h1-tracking",
+     "h1-transform",
+     "h2-size",
+     "h2-weight",
+     "h2-tracking",
+     "h2-transform",
+     "label-transform",
+     "label-tracking",
+     "kpi-size",
+     "kpi-weight"
+    ]
+   },
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "button",
+   "label": "Button style",
+   "type": "enum",
+   "values": [
+    "solid",
+    "pill",
+    "outline",
+    "block"
+   ],
+   "default": "solid",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "solid": [
+      "var(--ade-radius-sm)",
+      "1px",
+      "none",
+      "none",
+      "0em",
+      "var(--ade-space-12)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-accent-fg)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-border)",
+      "var(--ade-color-accent-hover)",
+      "var(--ade-color-accent-fg)"
+     ],
+     "pill": [
+      "999px",
+      "1px",
+      "none",
+      "none",
+      "0em",
+      "var(--ade-space-20)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-accent-fg)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-border)",
+      "var(--ade-color-accent-hover)",
+      "var(--ade-color-accent-fg)"
+     ],
+     "outline": [
+      "var(--ade-radius-sm)",
+      "1.5px",
+      "none",
+      "none",
+      "0.01em",
+      "var(--ade-space-16)",
+      "var(--ade-color-surface)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-border-strong)",
+      "var(--ade-color-accent-subtle)",
+      "var(--ade-color-accent)"
+     ],
+     "block": [
+      "var(--ade-radius-sm)",
+      "2px",
+      "3px 3px 0 var(--ade-color-fg)",
+      "uppercase",
+      "0.04em",
+      "var(--ade-space-16)",
+      "var(--ade-color-accent)",
+      "var(--ade-color-accent-fg)",
+      "var(--ade-color-fg)",
+      "var(--ade-color-fg)",
+      "var(--ade-color-accent-hover)",
+      "var(--ade-color-accent-fg)"
+     ]
+    },
+    "fields": [
+     "radius",
+     "border-width",
+     "shadow",
+     "transform",
+     "tracking",
+     "pad-x",
+     "primary-bg",
+     "primary-fg",
+     "primary-border",
+     "border-color",
+     "primary-hover-bg",
+     "primary-hover-fg"
+    ]
+   },
+   "since": 1,
+   "layer": "component"
+  },
+  {
+   "id": "badge",
+   "label": "Status badge style",
+   "type": "enum",
+   "values": [
+    "soft",
+    "dot",
+    "outline",
+    "tag"
+   ],
+   "default": "soft",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "soft": [
+      "initial",
+      "0px",
+      "999px",
+      "block",
+      "var(--ade-space-8)",
+      "none",
+      "0em",
+      500
+     ],
+     "dot": [
+      "transparent",
+      "0px",
+      "0px",
+      "block",
+      "0px",
+      "none",
+      "0em",
+      500
+     ],
+     "outline": [
+      "transparent",
+      "1px",
+      "var(--ade-radius-sm)",
+      "none",
+      "var(--ade-space-8)",
+      "none",
+      "0em",
+      600
+     ],
+     "tag": [
+      "initial",
+      "0px",
+      "2px",
+      "none",
+      "var(--ade-space-8)",
+      "uppercase",
+      "0.06em",
+      700
+     ]
+    },
+    "fields": [
+     "bg",
+     "border-width",
+     "radius",
+     "dot",
+     "pad-x",
+     "transform",
+     "tracking",
+     "weight"
+    ]
+   },
+   "since": 1,
+   "layer": "component"
+  },
+  {
+   "id": "backdrop",
+   "label": "Page background",
+   "type": "enum",
+   "values": [
+    "plain",
+    "tint",
+    "dots",
+    "glow"
+   ],
+   "default": "plain",
+   "scopes": [
+    "global"
+   ],
+   "group": "structure",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "plain": [
+      "none",
+      "auto"
+     ],
+     "tint": [
+      "none",
+      "auto"
+     ],
+     "dots": [
+      "radial-gradient(var(--ade-color-border-strong) 1px, transparent 1.6px)",
+      "16px 16px"
+     ],
+     "glow": [
+      "radial-gradient(1000px 560px at 8% -10%, var(--ade-color-accent-subtle), transparent 72%), radial-gradient(800px 500px at 100% 0%, var(--ade-color-info-subtle), transparent 70%)",
+      "auto"
+     ]
+    },
+    "fields": [
+     "image",
+     "size"
+    ]
+   },
+   "a11y": "tint darkens text inks that sit on the page background (D-048)",
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "accent",
+   "label": "Accent colour (palette seed)",
+   "type": "color",
+   "default": "#3b5bdb",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "colour",
+   "control": "color",
+   "structural": false,
+   "visualWeight": 0.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine"
+   },
+   "a11y": "accent is darkened/lightened until all accent pairs reach 4.5:1 (text) / 3:1 (UI)",
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "neutral",
+   "label": "Neutral palette",
+   "type": "enum",
+   "values": [
+    "slate",
+    "gray",
+    "zinc",
+    "stone",
+    "sand"
+   ],
+   "default": "slate",
+   "scopes": [
+    "global"
+   ],
+   "group": "colour",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.25,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "slate": "#64748b",
+     "gray": "#6b7280",
+     "zinc": "#71717a",
+     "stone": "#78716c",
+     "sand": "#857a68"
+    }
+   },
+   "a11y": "neutral-derived text colours pass the contrast gate",
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "font",
+   "label": "UI / body typeface",
+   "type": "enum",
+   "values": [
+    "system-sans",
+    "humanist",
+    "geometric",
+    "serif",
+    "mono",
+    "condensed"
+   ],
+   "default": "system-sans",
+   "scopes": [
+    "global"
+   ],
+   "group": "typography",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 2,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "system-sans": [
+      "Segoe UI",
+      "system-ui",
+      "-apple-system",
+      "Roboto",
+      "Helvetica Neue",
+      "Arial",
+      "sans-serif"
+     ],
+     "humanist": [
+      "Segoe UI Variable Text",
+      "Segoe UI",
+      "Candara",
+      "Optima",
+      "Noto Sans",
+      "sans-serif"
+     ],
+     "geometric": [
+      "Century Gothic",
+      "Avenir Next",
+      "Avenir",
+      "Futura",
+      "URW Gothic",
+      "sans-serif"
+     ],
+     "serif": [
+      "Georgia",
+      "Cambria",
+      "Iowan Old Style",
+      "Times New Roman",
+      "serif"
+     ],
+     "mono": [
+      "Cascadia Code",
+      "SFMono-Regular",
+      "Consolas",
+      "Menlo",
+      "monospace"
+     ],
+     "condensed": [
+      "Bahnschrift",
+      "DIN Alternate",
+      "Roboto Condensed",
+      "Arial Narrow",
+      "sans-serif"
+     ]
+    }
+   },
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "heading_font",
+   "label": "Heading typeface",
+   "type": "enum",
+   "values": [
+    "same",
+    "system-sans",
+    "humanist",
+    "geometric",
+    "serif",
+    "mono",
+    "condensed"
+   ],
+   "default": "same",
+   "scopes": [
+    "global"
+   ],
+   "group": "typography",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "engine"
+   },
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "font_size",
+   "label": "Base font size (px)",
+   "type": "enum",
+   "values": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "default": 14,
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "typography",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.25,
+   "lockable": true,
+   "css": {
+    "mode": "engine"
+   },
+   "a11y": "minimum 13 px",
+   "since": 1,
+   "validation": {
+    "min": 13
+   },
+   "layer": "visual"
+  },
+  {
+   "id": "spacing",
+   "label": "Spacing scale",
+   "type": "enum",
+   "values": [
+    "tight",
+    "normal",
+    "airy"
+   ],
+   "default": "normal",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "spacing",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.75,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "tight": 0.75,
+     "normal": 1.0,
+     "airy": 1.25
+    }
+   },
+   "since": 1,
+   "layer": "layout"
+  },
+  {
+   "id": "radius",
+   "label": "Border radius",
+   "type": "enum",
+   "values": [
+    "none",
+    "small",
+    "medium",
+    "large"
+   ],
+   "default": "small",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "shape",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "none": [
+      0,
+      0,
+      0
+     ],
+     "small": [
+      4,
+      6,
+      8
+     ],
+     "medium": [
+      6,
+      10,
+      14
+     ],
+     "large": [
+      10,
+      16,
+      22
+     ]
+    },
+    "fields": [
+     "sm",
+     "md",
+     "lg"
+    ]
+   },
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "shadow",
+   "label": "Shadow / elevation",
+   "type": "enum",
+   "values": [
+    "none",
+    "subtle",
+    "elevated"
+   ],
+   "default": "subtle",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "shape",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "light": {
+      "none": [
+       "none",
+       "none",
+       "none"
+      ],
+      "subtle": [
+       "0 1px 2px rgba(11,15,25,.06)",
+       "0 4px 12px rgba(11,15,25,.08)",
+       "0 12px 32px rgba(11,15,25,.12)"
+      ],
+      "elevated": [
+       "0 1px 3px rgba(11,15,25,.10)",
+       "0 8px 24px rgba(11,15,25,.14)",
+       "0 20px 48px rgba(11,15,25,.20)"
+      ]
+     },
+     "dark": {
+      "none": [
+       "none",
+       "none",
+       "none"
+      ],
+      "subtle": [
+       "0 1px 2px rgba(0,0,0,.35)",
+       "0 4px 12px rgba(0,0,0,.40)",
+       "0 12px 32px rgba(0,0,0,.50)"
+      ],
+      "elevated": [
+       "0 2px 4px rgba(0,0,0,.45)",
+       "0 10px 28px rgba(0,0,0,.55)",
+       "0 24px 56px rgba(0,0,0,.65)"
+      ]
+     }
+    },
+    "fields": [
+     "sm",
+     "md",
+     "lg"
+    ]
+   },
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "density",
+   "label": "Information density (row height)",
+   "type": "enum",
+   "values": [
+    "compact",
+    "comfortable",
+    "spacious"
+   ],
+   "default": "comfortable",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "spacing",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.75,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "compact": 32,
+     "comfortable": 40,
+     "spacious": 48
+    }
+   },
+   "a11y": "control height ≥ 32 px (target size)",
+   "since": 1,
+   "layer": "layout"
+  },
+  {
+   "id": "table",
+   "label": "Table style",
+   "type": "enum",
+   "values": [
+    "lines",
+    "zebra",
+    "minimal"
+   ],
+   "default": "lines",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "lines": [
+      "var(--ade-color-border)",
+      "transparent",
+      "var(--ade-color-surface-subtle)"
+     ],
+     "zebra": [
+      "transparent",
+      "var(--ade-color-surface-subtle)",
+      "var(--ade-color-surface-subtle)"
+     ],
+     "minimal": [
+      "transparent",
+      "transparent",
+      "transparent"
+     ]
+    },
+    "fields": [
+     "rule",
+     "stripe",
+     "head-bg"
+    ]
+   },
+   "a11y": "zebra stripe avoids the sunken surface (muted text fails on it)",
+   "since": 1,
+   "layer": "component"
+  },
+  {
+   "id": "chart",
+   "label": "Chart style",
+   "type": "enum",
+   "values": [
+    "gridded",
+    "clean",
+    "bold"
+   ],
+   "default": "gridded",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.5,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "gridded": [
+      "2px",
+      "2 3",
+      "1",
+      "2px"
+     ],
+     "clean": [
+      "4px",
+      "none",
+      "0",
+      "2px"
+     ],
+     "bold": [
+      "0px",
+      "none",
+      "1",
+      "3px"
+     ]
+    },
+    "fields": [
+     "bar-radius",
+     "grid-dash",
+     "grid-opacity",
+     "line-width"
+    ]
+   },
+   "since": 1,
+   "layer": "component"
+  },
+  {
+   "id": "icon",
+   "label": "Icon stroke style",
+   "type": "enum",
+   "values": [
+    "thin",
+    "regular",
+    "bold"
+   ],
+   "default": "regular",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.25,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "thin": 1.5,
+     "regular": 1.75,
+     "bold": 2.25
+    }
+   },
+   "since": 1,
+   "layer": "visual"
+  },
+  {
+   "id": "motion",
+   "label": "Animation intensity",
+   "type": "enum",
+   "values": [
+    "reduced",
+    "standard",
+    "expressive"
+   ],
+   "default": "standard",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "motion",
+   "control": "select",
+   "structural": false,
+   "visualWeight": 0.25,
+   "lockable": true,
+   "css": {
+    "mode": "engine",
+    "table": {
+     "reduced": [
+      0,
+      0
+     ],
+     "standard": [
+      120,
+      200
+     ],
+     "expressive": [
+      180,
+      320
+     ]
+    },
+    "fields": [
+     "fast-ms",
+     "base-ms"
+    ]
+   },
+   "a11y": "prefers-reduced-motion forces 0 ms durations regardless of value",
+   "since": 1,
+   "layer": "interaction"
+  },
+  {
+   "id": "table_layout",
+   "label": "Table structure",
+   "type": "enum",
+   "values": [
+    "standard",
+    "grid",
+    "cards",
+    "split",
+    "grouped"
+   ],
+   "default": "standard",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "layer": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1.5,
+   "lockable": true,
+   "css": {
+    "mode": "map",
+    "emitDefault": false,
+    "vars": {
+     "table-layout": {
+      "standard": "standard",
+      "grid": "grid",
+      "cards": "cards",
+      "split": "split",
+      "grouped": "grouped"
+     }
+    }
+   },
+   "renderer": {
+    "adapter": "table-structure",
+    "component": "table",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js#drawTableInner",
+     "examples/admin-demo/site/app.css (.records[data-table-layout=…])"
+    ]
+   },
+   "a11y": "Every structure keeps the sort controls, row checkboxes, status text and the batch bar; split adds a labelled details panel.",
+   "since": 1,
+   "addedIn": "Phase 08",
+   "compat": [
+    {
+     "when": {
+      "layout": [
+       "stack"
+      ]
+     },
+     "forbid": {
+      "table_layout": [
+       "split"
+      ]
+     },
+     "reason": "a single narrow column cannot hold a list and a details panel side by side"
+    }
+   ]
+  },
+  {
+   "id": "kpi_style",
+   "label": "Key figure style",
+   "type": "enum",
+   "values": [
+    "stat",
+    "trend",
+    "meter",
+    "strip"
+   ],
+   "default": "stat",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "layer": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "map",
+    "emitDefault": false,
+    "vars": {
+     "kpi-style": {
+      "stat": "stat",
+      "trend": "trend",
+      "meter": "meter",
+      "strip": "strip"
+     }
+    }
+   },
+   "renderer": {
+    "adapter": "kpi-style",
+    "component": "kpi",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js#dashboard",
+     "examples/admin-demo/site/app.css (.kpis[data-kpi-style=…])"
+    ]
+   },
+   "a11y": "Trend lines and bars are labelled images; the figure itself stays text.",
+   "since": 1,
+   "addedIn": "Phase 08",
+   "compat": [
+    {
+     "when": {
+      "layout": [
+       "bento"
+      ]
+     },
+     "forbid": {
+      "kpi_style": [
+       "strip"
+      ]
+     },
+     "reason": "bento turns the first figure into a hero tile; a joined strip cannot hold it"
+    }
+   ]
+  },
+  {
+   "id": "chart_style",
+   "label": "Chart marks",
+   "type": "enum",
+   "values": [
+    "bars",
+    "bullet",
+    "lollipop",
+    "area"
+   ],
+   "default": "bars",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "layer": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "map",
+    "emitDefault": false,
+    "vars": {
+     "chart-style": {
+      "bars": "bars",
+      "bullet": "bullet",
+      "lollipop": "lollipop",
+      "area": "area"
+     }
+    }
+   },
+   "renderer": {
+    "adapter": "chart-marks",
+    "component": "chart",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js#barChart/lineChart",
+     "examples/admin-demo/site/app.css (.chart …)"
+    ]
+   },
+   "a11y": "All marks start from a zero baseline for comparisons; gaps stay gaps; the data table alternative is unchanged.",
+   "since": 1,
+   "addedIn": "Phase 08"
+  },
+  {
+   "id": "form_layout",
+   "label": "Form layout",
+   "type": "enum",
+   "values": [
+    "split",
+    "focused",
+    "stepper",
+    "inline",
+    "sectioned"
+   ],
+   "default": "split",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "layer": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "map",
+    "emitDefault": false,
+    "vars": {
+     "form-layout": {
+      "split": "split",
+      "focused": "focused",
+      "stepper": "stepper",
+      "inline": "inline",
+      "sectioned": "sectioned"
+     }
+    }
+   },
+   "renderer": {
+    "adapter": "form-layout",
+    "component": "form",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js#formStep",
+     "examples/admin-demo/site/app.css (.form-wrap[data-form-layout=…])"
+    ]
+   },
+   "a11y": "Labels stay visible above or beside every field; error summary, inline errors and the review step are kept in every layout.",
+   "since": 1,
+   "addedIn": "Phase 08"
+  },
+  {
+   "id": "calendar_view",
+   "label": "Calendar view",
+   "type": "enum",
+   "values": [
+    "month",
+    "agenda",
+    "timeline",
+    "split"
+   ],
+   "default": "month",
+   "scopes": [
+    "global",
+    "page",
+    "component"
+   ],
+   "group": "component",
+   "layer": "component",
+   "control": "select",
+   "structural": true,
+   "visualWeight": 1,
+   "lockable": true,
+   "css": {
+    "mode": "map",
+    "emitDefault": false,
+    "vars": {
+     "calendar-view": {
+      "month": "month",
+      "agenda": "agenda",
+      "timeline": "timeline",
+      "split": "split"
+     }
+    }
+   },
+   "renderer": {
+    "adapter": "calendar-view",
+    "component": "calendar",
+    "implementedBy": [
+     "examples/admin-demo/site/app.js#schedule",
+     "examples/admin-demo/site/app.css (.sched[data-calendar-view=…])"
+    ]
+   },
+   "a11y": "Phones always get the agenda list; the task list with checkboxes is kept in every view.",
+   "since": 1,
+   "addedIn": "Phase 08"
+  }
+ ],
+ "layers": {
+  "visual": "Visual language — colour, type, shape, background",
+  "layout": "Layout system — page composition, navigation, spacing and density",
+  "component": "Component system — containers, buttons, status, tables, key figures, charts, forms, calendars",
+  "interaction": "Interaction system — motion (navigation behaviour and selection patterns live in the nav and table structures)"
+ }
+}

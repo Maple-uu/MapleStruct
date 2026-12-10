@@ -1,0 +1,5 @@
+<form class="filters" method="get" action="/orders"><label>Search items<input name="q" value="$q" type="search"></label>
+<label>Status<select name="state">$states</select></label><label>Sort by<select name="sort">$sorts</select></label><button>Apply filters</button></form>
+<section class="order-list" aria-label="Order register"><div class="table-scroll" role="region" aria-label="Scrollable order register" tabindex="0">
+<table><caption>Purchase orders</caption><thead><tr><th scope="col">Order</th><th scope="col">Item</th><th scope="col">Units</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead><tbody>$rows</tbody></table></div></section>
+<nav class="pager" aria-label="Pagination"><span>Page $number of $pages</span> $links</nav>

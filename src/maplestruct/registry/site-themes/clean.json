@@ -1,0 +1,72 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "clean",
+ "order": 1,
+ "name": {
+  "zh": "清爽",
+  "en": "Clean"
+ },
+ "summary": {
+  "zh": "常见的管理后台：左侧导航、白色卡片、蓝色只用于重点。稳妥、好读，适合大多数内部系统。",
+  "en": "The familiar admin look: left navigation, white cards, blue only for what matters. Safe and easy to read."
+ },
+ "typeLabel": {
+  "zh": "微软雅黑",
+  "en": "Microsoft YaHei"
+ },
+ "colorLabel": {
+  "zh": "浅色 · 克制强调（蓝）",
+  "en": "light · restrained accent (blue)"
+ },
+ "basedOn": "meridian",
+ "fonts": {
+  "body": [
+   "Segoe UI",
+   "Microsoft YaHei UI",
+   "Microsoft YaHei",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Segoe UI Semibold",
+   "Segoe UI",
+   "Microsoft YaHei UI",
+   "Microsoft YaHei",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ]
+ },
+ "params": {
+  "theme": "light",
+  "accent": "#2563eb",
+  "neutral": "slate",
+  "font": "system-sans",
+  "heading_font": "same",
+  "font_size": 14,
+  "spacing": "normal",
+  "radius": "medium",
+  "shadow": "subtle",
+  "density": "comfortable",
+  "nav": "sidebar",
+  "card": "raised",
+  "table": "lines",
+  "chart": "gridded",
+  "icon": "regular",
+  "motion": "reduced",
+  "layout": "cards",
+  "nav_style": "soft",
+  "heading": "standard",
+  "button": "solid",
+  "badge": "soft",
+  "backdrop": "plain",
+  "kpi_style": "trend",
+  "table_layout": "standard",
+  "form_layout": "split",
+  "chart_style": "bars",
+  "calendar_view": "month"
+ }
+}

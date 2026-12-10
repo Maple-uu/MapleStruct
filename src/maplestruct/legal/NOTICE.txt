@@ -1,0 +1,12 @@
+MapleStruct
+Copyright 2026 Maple-uu
+
+This product is licensed under the Apache License, Version 2.0 (SPDX-License-Identifier: Apache-2.0).
+You may not use this product except in compliance with the License. A copy of the License is in the LICENSE file
+distributed with it, and at http://www.apache.org/licenses/LICENSE-2.0.
+
+Applications exported by MapleStruct include MapleStruct runtime files (app.py, business.py, operations.py,
+tabular.py, contract.py and the files in public/ other than the application's own assets). Those runtime files remain
+under the Apache License, Version 2.0; a copy of the License and of this NOTICE is placed in the exported application's
+LICENSES/ folder. The designs, data and handler code (functions.py) that users create are theirs and are not covered
+by this NOTICE.

@@ -1,0 +1,73 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "nocturne",
+ "order": 8,
+ "name": {
+  "zh": "深海",
+  "en": "Nocturne"
+ },
+ "summary": {
+  "zh": "深色而安静：左侧图标窄栏、大圆角填色卡片、首个指标用青色大色块、面积图和光晕。适合展示屏和晚间使用。",
+  "en": "Dark and calm: an icon rail, large rounded tinted cards, the lead figure in teal, area charts and a glow."
+ },
+ "typeLabel": {
+  "zh": "几何拉丁 + 等线",
+  "en": "geometric Latin + DengXian"
+ },
+ "colorLabel": {
+  "zh": "深色 · 青色大色块与光晕",
+  "en": "dark · teal blocks and glow"
+ },
+ "basedOn": "nocturne",
+ "fonts": {
+  "body": [
+   "Century Gothic",
+   "Segoe UI",
+   "DengXian",
+   "等线",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Century Gothic",
+   "Segoe UI",
+   "Microsoft YaHei UI",
+   "Microsoft YaHei",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ]
+ },
+ "params": {
+  "theme": "dark",
+  "accent": "#15aabf",
+  "neutral": "zinc",
+  "font": "geometric",
+  "heading_font": "same",
+  "font_size": 14,
+  "spacing": "normal",
+  "radius": "large",
+  "shadow": "none",
+  "density": "comfortable",
+  "nav": "rail",
+  "card": "tinted",
+  "table": "minimal",
+  "chart": "clean",
+  "icon": "thin",
+  "motion": "standard",
+  "layout": "bento",
+  "nav_style": "contrast",
+  "heading": "display",
+  "button": "pill",
+  "badge": "soft",
+  "backdrop": "glow",
+  "kpi_style": "trend",
+  "chart_style": "area",
+  "form_layout": "sectioned",
+  "calendar_view": "split",
+  "table_layout": "standard"
+ }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MapleStruct">
+  <defs>
+    <linearGradient id="ms-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0703C"/>
+      <stop offset="1" stop-color="#B92D1C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#ms-bg)"/>
+  <path fill="#fff" d="M32 6 L36 15 L40.5 13 L39.5 24 L51 17 L48 27 L53 28.5 L45.5 36 L54 42 L40 44 L35 48.5 L33.2 48.5 L33.2 58 L30.8 58 L30.8 48.5 L29 48.5 L24 44 L10 42 L18.5 36 L11 28.5 L16 27 L13 17 L24.5 24 L23.5 13 L28 15 Z"/>
+  <g stroke="#D4442A" stroke-width="1.8" stroke-linecap="round" fill="none">
+    <path d="M32 42 L32 14 M32 42 L46 22.5 M32 42 L18 22.5 M32 42 L47 40.6 M32 42 L17 40.6"/>
+  </g>
+  <g fill="#D4442A">
+    <circle cx="32" cy="14" r="2"/><circle cx="46" cy="22.5" r="2"/><circle cx="18" cy="22.5" r="2"/>
+    <circle cx="47" cy="40.6" r="2"/><circle cx="17" cy="40.6" r="2"/>
+    <circle cx="32" cy="42" r="3.4"/>
+  </g>
+  <circle cx="32" cy="42" r="1.5" fill="#fff"/>
+</svg>

@@ -1,0 +1,78 @@
+{
+  "templateId": "civic",
+  "name": "Civic Plain",
+  "version": "2.1.0",
+  "origin": "research-synthesis",
+  "summary": "Public-service plainness: one narrow reading column, 16px text, heavy headings, black top bar, square outlined boxes, outline status labels and large touch targets.",
+  "suitableFor": {
+    "purposes": [
+      "public-service",
+      "occasional-use",
+      "forms",
+      "accessibility-first",
+      "small-org"
+    ],
+    "audiences": [
+      "occasional-use",
+      "mixed-skill",
+      "public"
+    ],
+    "modules": [
+      "form",
+      "calendar",
+      "dashboard"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#2459a8",
+    "neutral": "gray",
+    "font": "system-sans",
+    "heading_font": "same",
+    "font_size": 16,
+    "spacing": "normal",
+    "radius": "none",
+    "shadow": "none",
+    "density": "spacious",
+    "nav": "topbar",
+    "card": "outline",
+    "table": "lines",
+    "chart": "bold",
+    "icon": "bold",
+    "motion": "reduced",
+    "layout": "stack",
+    "nav_style": "contrast",
+    "heading": "heavy",
+    "button": "solid",
+    "badge": "outline",
+    "backdrop": "plain",
+    "form_layout": "stepper",
+    "calendar_view": "agenda",
+    "table_layout": "standard"
+  },
+  "layout": "Single 880px column: everything in reading order, KPIs as a 2x2 block, one section after another; black top bar.",
+  "components": "Square outlined boxes, heavy 37px headings, square filled buttons, outline status labels, 48px rows.",
+  "references": [
+    {
+      "refId": "REF-GOVUK-TYPE",
+      "borrowed": "16px+ body text, rhythm-bound line heights"
+    },
+    {
+      "refId": "REF-GOVUK-QUESTIONS",
+      "borrowed": "plain forms, optional marking, error summary"
+    }
+  ],
+  "strengths": [
+    "Most legible; best for occasional or less technical users",
+    "Large targets work well on touch; linear order suits screen readers"
+  ],
+  "limitations": [
+    "Fewest items per screen; long scrolling for daily data work",
+    "Plain look may read as 'government' rather than brand"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). Sources are reference-only; no code, assets, brand colours or copy taken.",
+  "changes": [
+    "Phase 08: stepped form with a visible progress indicator, agenda calendar."
+  ]
+}

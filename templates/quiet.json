@@ -1,0 +1,73 @@
+{
+  "templateId": "quiet",
+  "name": "Quiet Premium",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Premium minimalism: an icon rail, open pages with no boxes (only hairline rules), large light figures, charcoal accent, outline buttons, area charts, a focused form and an agenda calendar. Whitespace does the work.",
+  "suitableFor": {
+    "purposes": [
+      "brand-forward",
+      "client-portal",
+      "reporting",
+      "small-org"
+    ],
+    "audiences": [
+      "clients",
+      "occasional-use",
+      "staff"
+    ],
+    "modules": [
+      "dashboard",
+      "form",
+      "calendar",
+      "data-visualization"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#343a40",
+    "neutral": "gray",
+    "font": "geometric",
+    "heading_font": "same",
+    "font_size": 15,
+    "spacing": "airy",
+    "radius": "none",
+    "shadow": "none",
+    "density": "comfortable",
+    "nav": "rail",
+    "nav_style": "line",
+    "card": "flat",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "thin",
+    "motion": "standard",
+    "layout": "cards",
+    "heading": "display",
+    "button": "outline",
+    "badge": "dot",
+    "backdrop": "plain",
+    "table_layout": "standard",
+    "kpi_style": "stat",
+    "chart_style": "area",
+    "form_layout": "focused",
+    "calendar_view": "agenda"
+  },
+  "layout": "Icon rail; the standard card grid but with every box removed — sections are separated by a single hairline.",
+  "components": "Flat sections with top rules, large display figures, charcoal accent, outline buttons, dot status labels, unruled tables.",
+  "references": [
+    {
+      "refId": "REF-PRIMER-TYPE",
+      "borrowed": "restrained type scale"
+    }
+  ],
+  "strengths": [
+    "Calm, expensive feel; content stands out",
+    "Few colours make status labels easy to spot"
+  ],
+  "limitations": [
+    "Charcoal accent gives weak emphasis to primary actions",
+    "Low density: long tables need scrolling"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

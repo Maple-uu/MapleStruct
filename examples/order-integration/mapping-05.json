@@ -1,0 +1,270 @@
+{
+  "schema": "ade.target-mapping/1",
+  "project": "Harbor Supply order desk",
+  "baseline": "66205e3",
+  "evidence": [
+    {
+      "topic": "stack",
+      "finding": "Python WSGI and SQLite",
+      "file": "app.py",
+      "needles": [
+        "from wsgiref.simple_server import make_server"
+      ]
+    },
+    {
+      "topic": "persistence",
+      "finding": "SQLite transaction per request",
+      "file": "app.py",
+      "needles": [
+        "with closing(sqlite3.connect(db)) as con, con:"
+      ]
+    },
+    {
+      "topic": "templates",
+      "finding": "Server-side Python string.Template",
+      "file": "app.py",
+      "needles": [
+        "return Template("
+      ]
+    },
+    {
+      "topic": "routes",
+      "finding": "GET /, /login, /orders, /new; POST /login, /orders, /receive",
+      "file": "app.py",
+      "needles": [
+        "path == \"/\"",
+        "path == \"/login\"",
+        "path == \"/orders\"",
+        "path == \"/new\"",
+        "path == \"/receive\""
+      ]
+    },
+    {
+      "topic": "components",
+      "finding": "Order list, status and sort filters, pagination",
+      "file": "templates/orders.html",
+      "needles": [
+        "<table>",
+        "class=\"filters\"",
+        "class=\"pager\""
+      ]
+    },
+    {
+      "topic": "layout",
+      "finding": "Dashboard summary, distribution meters and open-order queue",
+      "file": "templates/dashboard.html",
+      "needles": [
+        "class=\"overview\"",
+        "<meter",
+        "class=\"panel queue\""
+      ]
+    },
+    {
+      "topic": "navigation",
+      "finding": "Role-filtered links with active-page marker",
+      "file": "app.py",
+      "needles": [
+        "aria-current",
+        "if url == \"/new\" and user != \"buyer\""
+      ]
+    },
+    {
+      "topic": "responsive",
+      "finding": "Viewport metadata, wrap at narrow widths, scrollable order register",
+      "file": "static/base.css",
+      "needles": [
+        "@media (max-width:600px)"
+      ]
+    },
+    {
+      "topic": "businessBoundaries",
+      "finding": "Sessions, role checks, CSRF, validation, SQL write and state transition",
+      "file": "app.py",
+      "needles": [
+        "sessions.get(sid",
+        "csrf.encode()",
+        "UPDATE orders",
+        "INSERT INTO orders",
+        "user != \"buyer\""
+      ]
+    },
+    {
+      "topic": "tests",
+      "finding": "Persistent writes and independent role checks",
+      "file": "test_app.py",
+      "needles": [
+        "test_access_and_read_only_boundary",
+        "test_create_receive_replay_and_persistence",
+        "test_search_filter_sort_and_paging"
+      ]
+    },
+    {
+      "topic": "accessibility",
+      "finding": "Semantic table, caption, labeled filter form, keyboard-reachable scroll container",
+      "file": "templates/orders.html",
+      "needles": [
+        "<caption>",
+        "scope=\"col\"",
+        "tabindex=\"0\"",
+        "<label>"
+      ]
+    }
+  ],
+  "inferred": [
+    "CSS-only revisions can preserve server contracts if HTTP tests and browser regressions remain green.",
+    "Template-level changes preserve server contracts when placeholders, forms, links, ids, labels and semantics are unchanged (htmlcontract check)."
+  ],
+  "unknown": [
+    "Production identity provider, deployment, real data volumes and other browser engines."
+  ],
+  "previewFiles": [
+    "templates/shell.html",
+    "templates/login.html",
+    "templates/new.html",
+    "templates/orders.html",
+    "templates/dashboard.html",
+    "templates/receive.html",
+    "static/base.css",
+    "static/dashboard.css",
+    "static/table.css",
+    "static/desk.js"
+  ],
+  "protected": [
+    "app.py",
+    "test_app.py",
+    "static/desk.js",
+    "templates/shell.html",
+    "templates/login.html",
+    "templates/new.html",
+    "templates/orders.html",
+    "templates/receive.html"
+  ],
+  "surfaces": {
+    "static/base.css": {
+      "scope": "global",
+      "sha256": "5b098bcdf973f8b793eb5148c11a9ce51722b95f5470cc803234eba9dd30d129"
+    },
+    "static/dashboard.css": {
+      "scope": "page:dashboard",
+      "selector": "main[data-page=\"dashboard\"]",
+      "sha256": "265ea0562fbd2774433f719646bf078bde266604953d8149ed8bf29391034ce5"
+    },
+    "static/table.css": {
+      "scope": "component:table",
+      "selector": ".order-list",
+      "sha256": "85e815a67de8785b9a16eda85208b4c7276240ae6c7ac0927e6fed1a3063634f"
+    },
+    "templates/dashboard.html": {
+      "scope": "page:dashboard",
+      "kind": "html",
+      "sha256": "56d65aeecd7f5f3c3c8f41a1bdb41512aa3b4fceb86e31759b1bbf12fa873c9f"
+    }
+  },
+  "cases": {
+    "D1": {
+      "scope": "global",
+      "operations": [],
+      "specification": "Iteration proposal (ade.iteration/1, round kept): pager gap from the original hard-coded 14px to the spacing token --ade-space-12.",
+      "motivation": "Evaluator C-SPACING-SCALE (heuristic, minor) on /orders; fix generated by iteration.diagnose.",
+      "risks": [
+        "Selector applies to every nav.pager directly under main#content (one element in this app)."
+      ],
+      "acceptance": [
+        "C-SPACING-SCALE on orders resolved",
+        "No new objective issue",
+        "3 business tests + browser interactions pass"
+      ],
+      "changes": [
+        {
+          "path": "static/base.css",
+          "category": "css-structure",
+          "rules": "iteration-global.css"
+        }
+      ]
+    },
+    "D2": {
+      "scope": "page:dashboard",
+      "operations": [
+        {
+          "scope": "page:dashboard",
+          "param": "spacing",
+          "value": "airy"
+        }
+      ],
+      "specification": "Iteration proposal (round kept): dashboard meter label gap from the original hard-coded 4px to --ade-space-4 (5px in the airy dashboard scope).",
+      "motivation": "Evaluator C-SPACING-SCALE (heuristic, minor) on the dashboard; fix generated by iteration.diagnose.",
+      "risks": [
+        "Visual change is 1px; value is consistency, not appearance."
+      ],
+      "acceptance": [
+        "C-SPACING-SCALE on dashboard resolved",
+        "No new objective issue",
+        "3 business tests + browser interactions pass"
+      ],
+      "changes": [
+        {
+          "path": "static/dashboard.css",
+          "category": "css-structure",
+          "rules": "iteration-dashboard.css"
+        }
+      ]
+    },
+    "E": {
+      "scope": "page:dashboard",
+      "operations": [
+        {
+          "scope": "page:dashboard",
+          "param": "spacing",
+          "value": "airy"
+        }
+      ],
+      "specification": "Task-first dashboard: the buyer's only action ('Awaiting receipt' with 'View open orders') moves to the top as a full-width banner; order summary and receiving status sit side by side below and stack on narrow screens. The template order changes so that DOM, focus and reading order follow the visual order (CSS reordering would separate them).",
+      "motivation": "agent-visual-judgement (task-orientation, visual-balance) recorded in the evaluation report — an opinion, not a measured defect; the user decides.",
+      "risks": [
+        "Reading order changes: the action is announced before the totals.",
+        "Selectors written against the old structure (e.g. case D2) must be re-planned after E."
+      ],
+      "acceptance": [
+        "htmlcontract: placeholders, elements, labels, meters, link and text unchanged",
+        "3 business tests + browser interactions pass",
+        "No new objective issue in the visual evaluation; axe 0 violations"
+      ],
+      "changes": [
+        {
+          "path": "templates/dashboard.html",
+          "category": "html-structure",
+          "template": "dashboard-05.html"
+        },
+        {
+          "path": "static/dashboard.css",
+          "category": "css-structure",
+          "rules": "dashboard-05.css"
+        }
+      ]
+    }
+  },
+  "testPlan": [
+    "WSGI role, CSRF, persistence, transition and replay assertions",
+    "Edge desktop, tablet and mobile geometry; real keyboard, forms and navigation",
+    "axe scan before and after; inspect screenshots",
+    "Exact rollback, repeat-apply and file ownership checks",
+    "Visual evaluation before/after (ade.visual-report/1); HTML business-contract check for template changes"
+  ],
+  "note": "Phase 05 mapping: the fixture as delivered by Phase 04 (cases A/B/C applied). mapping.json stays unchanged so the Phase 04 evidence remains reproducible. scopeOperations repeats the design operations already delivered per scope, so a new case on the same scope keeps them (e.g. the airy dashboard spacing of case B).",
+  "scopeOperations": {
+    "page:dashboard": [
+      {
+        "scope": "page:dashboard",
+        "param": "spacing",
+        "value": "airy"
+      }
+    ],
+    "component:table": [
+      {
+        "scope": "component:table",
+        "param": "table",
+        "value": "zebra"
+      }
+    ]
+  }
+}

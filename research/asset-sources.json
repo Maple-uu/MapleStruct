@@ -1,0 +1,17 @@
+{
+  "schema": "ade.asset-sources/0.1",
+  "note": "Licensed asset sources for `ade design asset-search` / `asset-fetch`. Add sources by appending entries; a source needs an explicit licence and a verifiable retrieval path. Indexes are read from local data; retrieval verifies the publisher's integrity hash before any file is written.",
+  "sources": [
+    {"id": "phosphor-core", "kind": "icon", "title": "Phosphor Icons (core SVG set)", "license": "MIT",
+     "creator": "Phosphor Icons (Helena Zhang, Tobias Fried)", "homepage": "https://phosphoricons.com",
+     "package": "@phosphor-icons/core", "version": "2.1.1",
+     "registryMeta": "https://registry.npmjs.org/@phosphor-icons%2fcore/2.1.1",
+     "svgPath": "package/assets/{weight}/{name}{suffix}.svg", "licensePath": "package/LICENSE",
+     "weights": ["thin", "light", "regular", "bold", "fill", "duotone"],
+     "index": {"from": "ui-ux-pro-max", "file": "data/phosphor-icons-upstream.json"}},
+    {"id": "google-fonts", "kind": "typography", "title": "Google Fonts (family metadata)", "license": "per family: OFL-1.1 / Apache-2.0 / UFL-1.0",
+     "creator": "per family (designers listed)", "homepage": "https://github.com/google/fonts",
+     "index": {"from": "ui-ux-pro-max", "file": "data/google-font-licenses.json"},
+     "retrieval": "search only — ADE briefs default to system fonts; font files are not fetched by this version"}
+  ]
+}

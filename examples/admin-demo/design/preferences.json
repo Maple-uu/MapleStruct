@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "ade.preferences/0.1",
+  "note": "Synthetic preference events for the demo org. Mirrors the kind of explicit feedback recorded in the lab case (compact tables, horizontal period summaries, restrained motion) but scoped to this fictional org only.",
+  "events": [
+    {"eventId": "P-001", "action": "set", "scope": {"org": "synthetic-meridian-lab"}, "key": "density", "value": "compact", "source": "user-explicit (synthetic)", "reason": "dense, aligned data tables"},
+    {"eventId": "P-002", "action": "set", "scope": {"org": "synthetic-meridian-lab"}, "key": "radius", "value": "small", "source": "user-explicit (synthetic)", "reason": "crisp, professional look"},
+    {"eventId": "P-003", "action": "set", "scope": {"org": "synthetic-meridian-lab"}, "key": "motion", "value": "reduced", "source": "user-explicit (synthetic)", "reason": "restrained animation"},
+    {"eventId": "P-004", "action": "set", "scope": {"org": "synthetic-meridian-lab"}, "key": "table_zebra", "value": true, "source": "user-explicit (synthetic)", "reason": "scan long rows"},
+    {"eventId": "P-005", "action": "revoke", "revokes": "P-004", "source": "user-explicit (synthetic)", "reason": "zebra felt noisy with hover; keep hover only"},
+    {"eventId": "P-006", "action": "set", "scope": {"org": "synthetic-meridian-lab"}, "key": "summary_layout", "value": "horizontal", "source": "user-explicit (synthetic)", "reason": "compare periods side by side"},
+    {"eventId": "P-007", "action": "set", "scope": {"org": "another-synthetic-org"}, "key": "radius", "value": "medium", "source": "user-explicit (synthetic)", "reason": "different org; must not leak into this design"}
+  ]
+}

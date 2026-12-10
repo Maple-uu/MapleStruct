@@ -1,0 +1,30 @@
+{
+  "schema": "ade.design-config/0.1",
+  "versionId": "v1",
+  "sha256": "0e93ce0ef3fe3f14fad6fb4949dd621d808d4a692eb4afc75cf2ab69c543c2a1",
+  "userConfirmed": false,
+  "config": {
+    "template": "meridian",
+    "global": {
+      "theme": "light",
+      "accent": "#3b5bdb",
+      "neutral": "slate",
+      "font": "system-sans",
+      "heading_font": "same",
+      "font_size": 14,
+      "spacing": "normal",
+      "radius": "small",
+      "shadow": "subtle",
+      "density": "compact",
+      "nav": "sidebar",
+      "card": "raised",
+      "table": "lines",
+      "chart": "gridded",
+      "icon": "regular",
+      "motion": "reduced"
+    },
+    "pages": {},
+    "components": {}
+  },
+  "locks": []
+}

@@ -1,0 +1,73 @@
+{
+  "templateId": "mosaic",
+  "name": "Mosaic Bento",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Light bento board: centred page tabs, asymmetric tiles with an accent hero figure, tinted rounded tiles without borders, figures with trend lines, bar charts, a list with a details panel, a focused one-column form and an agenda calendar.",
+  "suitableFor": {
+    "purposes": [
+      "small-org",
+      "brand-forward",
+      "reporting",
+      "project-collaboration"
+    ],
+    "audiences": [
+      "staff",
+      "mixed-skill",
+      "clients"
+    ],
+    "modules": [
+      "dashboard",
+      "data-visualization",
+      "calendar",
+      "form"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#d9480f",
+    "neutral": "sand",
+    "font": "humanist",
+    "heading_font": "geometric",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "large",
+    "shadow": "none",
+    "density": "comfortable",
+    "nav": "tabs",
+    "nav_style": "soft",
+    "card": "tinted",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "regular",
+    "motion": "standard",
+    "layout": "bento",
+    "heading": "display",
+    "button": "solid",
+    "badge": "dot",
+    "backdrop": "plain",
+    "table_layout": "split",
+    "kpi_style": "trend",
+    "chart_style": "bars",
+    "form_layout": "focused",
+    "calendar_view": "agenda"
+  },
+  "layout": "Brand left and pages as a centred segmented control; dashboard as an asymmetric tile board with a large accent figure.",
+  "components": "Tinted rounded tiles, geometric display headings, trend lines in figures, bar charts, list + details panel, focused form, agenda calendar.",
+  "references": [
+    {
+      "refId": "REF-PRIMER-TYPE",
+      "borrowed": "heading/body pairing structure (different faces)"
+    }
+  ],
+  "strengths": [
+    "Friendly and brandable; the most important figure stands out",
+    "Tiles read well on wide screens"
+  ],
+  "limitations": [
+    "Tile order differs from reading order on wide screens",
+    "Less suited to very large tables"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

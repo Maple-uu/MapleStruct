@@ -1,0 +1,72 @@
+{
+  "templateId": "poster",
+  "name": "Poster Brutal",
+  "version": "1.1.0",
+  "origin": "research-synthesis",
+  "summary": "Neo-brutalist: thick black outlines with hard offset shadows, a violet navigation block, heavy geometric headings, uppercase block buttons and tags on a dotted paper background.",
+  "suitableFor": {
+    "purposes": [
+      "small-org",
+      "brand-forward",
+      "creative-team",
+      "events"
+    ],
+    "audiences": [
+      "staff",
+      "mixed-skill"
+    ],
+    "modules": [
+      "dashboard",
+      "calendar",
+      "form"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#6741d9",
+    "neutral": "stone",
+    "font": "geometric",
+    "heading_font": "same",
+    "font_size": 15,
+    "spacing": "normal",
+    "radius": "none",
+    "shadow": "none",
+    "density": "comfortable",
+    "nav": "sidebar",
+    "card": "brutal",
+    "table": "lines",
+    "chart": "bold",
+    "icon": "bold",
+    "motion": "standard",
+    "layout": "cards",
+    "nav_style": "accent",
+    "heading": "heavy",
+    "button": "block",
+    "badge": "tag",
+    "backdrop": "dots",
+    "table_layout": "grouped",
+    "kpi_style": "meter",
+    "chart_style": "bullet"
+  },
+  "layout": "Card grid with an accent-filled sidebar; every box is a hard-edged black-outlined block casting a solid offset shadow.",
+  "components": "2px black borders, 4px solid offset shadows, heavy headings, uppercase block buttons with hard shadows, uppercase tag badges, bold bars.",
+  "references": [
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "borrowed": "zero baseline and gap rules kept under a loud style"
+    }
+  ],
+  "strengths": [
+    "Strongest personality; memorable for small teams and events",
+    "Very clear boundaries between blocks"
+  ],
+  "limitations": [
+    "Visually loud for long daily sessions",
+    "Heavy outlines cost space on phones"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). Sources are reference-only; no code, assets, brand colours or copy taken.",
+  "changes": [
+    "Phase 08: table grouped by status, progress meters on key figures, bullet charts with target ticks."
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "schema": "ade.source-catalog/0.1",
+  "note": "Extensible catalog of public design references used by `ade design discover`. Add entries freely (or with `ade design discover --add`). Licence fields: `codeLicense` is the SPDX id reported by the GitHub licence API for the project repository on the date shown; page text, screenshots, brand marks and imagery are NOT covered and stay reference-only. Entries are data; nothing here is fetched until `ade design capture` passes URL policy and robots.txt.",
+  "discovery": [
+    {
+      "at": "2026-12-06",
+      "by": "Claude Code WebSearch (standard)",
+      "query": "open source admin dashboard template live demo MIT license"
+    },
+    {
+      "at": "2026-12-06",
+      "by": "Claude Code WebSearch (standard)",
+      "query": "public design system data table component guidelines dense enterprise"
+    },
+    {
+      "at": "2026-12-06",
+      "by": "GitHub REST /repos/{repo}/license",
+      "query": "licence check for each repository below"
+    }
+  ],
+  "sources": [
+    {
+      "id": "tabler-demo",
+      "url": "https://preview.tabler.io/",
+      "title": "Tabler — dashboard demo",
+      "kind": "live-demo",
+      "sourceType": "template-gallery",
+      "modules": [
+        "dashboard",
+        "data-table",
+        "data-visualization"
+      ],
+      "tags": [
+        "admin",
+        "dashboard",
+        "cards",
+        "topbar",
+        "light",
+        "bootstrap",
+        "dense",
+        "saas"
+      ],
+      "repo": "tabler/tabler",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "adminlte-demo",
+      "url": "https://adminlte.io/themes/v4/",
+      "title": "AdminLTE 4 — dashboard demo",
+      "kind": "live-demo",
+      "sourceType": "template-gallery",
+      "modules": [
+        "dashboard",
+        "data-visualization"
+      ],
+      "tags": [
+        "admin",
+        "dashboard",
+        "sidebar",
+        "dark-sidebar",
+        "cards",
+        "classic",
+        "bootstrap"
+      ],
+      "repo": "ColorlibHQ/AdminLTE",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "flowbite-admin",
+      "url": "https://flowbite-admin-dashboard.vercel.app/",
+      "title": "Flowbite Admin Dashboard — demo",
+      "kind": "live-demo",
+      "sourceType": "template-gallery",
+      "modules": [
+        "dashboard",
+        "data-table",
+        "data-visualization"
+      ],
+      "tags": [
+        "admin",
+        "dashboard",
+        "sidebar",
+        "tailwind",
+        "rounded",
+        "modern",
+        "saas"
+      ],
+      "repo": "themesberg/flowbite-admin-dashboard",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "adminkit-demo",
+      "url": "https://demo.adminkit.io/",
+      "title": "AdminKit — dashboard demo",
+      "kind": "live-demo",
+      "sourceType": "template-gallery",
+      "modules": [
+        "dashboard",
+        "data-visualization",
+        "calendar"
+      ],
+      "tags": [
+        "admin",
+        "dashboard",
+        "sidebar",
+        "dark-sidebar",
+        "cards",
+        "bootstrap",
+        "calm"
+      ],
+      "repo": "adminkit/adminkit",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "shadcn-dashboard",
+      "url": "https://ui.shadcn.com/examples/dashboard",
+      "title": "shadcn/ui — dashboard example",
+      "kind": "live-demo",
+      "sourceType": "component-demo",
+      "modules": [
+        "dashboard",
+        "data-table",
+        "data-visualization"
+      ],
+      "tags": [
+        "dashboard",
+        "minimal",
+        "neutral",
+        "sidebar",
+        "monochrome",
+        "modern",
+        "premium"
+      ],
+      "repo": "shadcn-ui/ui",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "carbon-table",
+      "url": "https://carbondesignsystem.com/components/data-table/usage/",
+      "title": "Carbon — data table usage",
+      "kind": "design-system-docs",
+      "sourceType": "design-documentation",
+      "modules": [
+        "data-table"
+      ],
+      "tags": [
+        "enterprise",
+        "dense",
+        "flat",
+        "square",
+        "ibm-plex",
+        "panels",
+        "professional"
+      ],
+      "repo": "carbon-design-system/carbon",
+      "codeLicense": "Apache-2.0",
+      "licenseCheckedAt": "2026-12-06",
+      "existingRef": "REF-CARBON-TABLE"
+    },
+    {
+      "id": "patternfly-table",
+      "url": "https://www.patternfly.org/components/table/design-guidelines",
+      "title": "PatternFly — table design guidelines",
+      "kind": "design-system-docs",
+      "sourceType": "design-documentation",
+      "modules": [
+        "data-table"
+      ],
+      "tags": [
+        "enterprise",
+        "dense",
+        "striping",
+        "professional",
+        "red-hat"
+      ],
+      "repo": "patternfly/patternfly-org",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "primer-datatable",
+      "url": "https://primer.style/product/components/data-table/guidelines",
+      "title": "Primer — data table guidelines",
+      "kind": "design-system-docs",
+      "sourceType": "design-documentation",
+      "modules": [
+        "data-table"
+      ],
+      "tags": [
+        "developer",
+        "dense",
+        "density-modes",
+        "minimal",
+        "professional"
+      ],
+      "repo": "primer/design",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "govuk-table",
+      "url": "https://design-system.service.gov.uk/components/table/",
+      "title": "GOV.UK Design System — table",
+      "kind": "design-system-docs",
+      "sourceType": "design-documentation",
+      "modules": [
+        "data-table",
+        "form"
+      ],
+      "tags": [
+        "public-sector",
+        "accessible",
+        "plain",
+        "single-column",
+        "stack",
+        "high-contrast"
+      ],
+      "repo": "alphagov/govuk-frontend",
+      "codeLicense": "MIT",
+      "licenseCheckedAt": "2026-12-06",
+      "existingRef": "REF-GOVUK-QUESTIONS"
+    },
+    {
+      "id": "uswds-table",
+      "url": "https://designsystem.digital.gov/components/table/",
+      "title": "USWDS — table",
+      "kind": "design-system-docs",
+      "sourceType": "design-documentation",
+      "modules": [
+        "data-table",
+        "form"
+      ],
+      "tags": [
+        "public-sector",
+        "accessible",
+        "plain",
+        "stack",
+        "editorial"
+      ],
+      "repo": "uswds/uswds",
+      "codeLicense": "NOASSERTION (GitHub API; LICENSE.md not reviewed)",
+      "licenseCheckedAt": "2026-12-06"
+    }
+  ],
+  "sourceTypes": "Phase 03.2 (D-052): design-documentation → rules/specs/stated tokens only (the docs site's own styling is not product style); component-demo → component visuals/states; template-gallery / live-application → layout, navigation, visual style; asset-repository → licensed assets only. See research.SOURCE_TYPES."
+}

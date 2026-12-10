@@ -1,0 +1,78 @@
+{
+  "templateId": "atelier",
+  "name": "Atelier Editorial",
+  "version": "2.1.0",
+  "origin": "research-synthesis",
+  "summary": "Editorial page: no boxes at all. Serif display headings over a humanist text face, a double rule under the title, sections divided by hairlines, figures set as large type on a warm tinted paper background, underlined navigation.",
+  "suitableFor": {
+    "purposes": [
+      "client-portal",
+      "small-org",
+      "occasional-use",
+      "brand-forward",
+      "reporting"
+    ],
+    "audiences": [
+      "clients",
+      "occasional-use",
+      "mixed-skill"
+    ],
+    "modules": [
+      "dashboard",
+      "form",
+      "calendar"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#b4532a",
+    "neutral": "sand",
+    "font": "humanist",
+    "heading_font": "serif",
+    "font_size": 15,
+    "spacing": "airy",
+    "radius": "none",
+    "shadow": "none",
+    "density": "comfortable",
+    "nav": "topbar",
+    "card": "flat",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "thin",
+    "motion": "standard",
+    "layout": "editorial",
+    "nav_style": "line",
+    "heading": "display",
+    "button": "outline",
+    "badge": "dot",
+    "backdrop": "tint",
+    "form_layout": "focused",
+    "calendar_view": "agenda",
+    "chart_style": "lollipop"
+  },
+  "layout": "Open editorial column: top navigation with underline marker, title over a double rule, KPI figures separated by vertical rules, sections divided by thin rules instead of cards.",
+  "components": "No card containers, 36px serif display headings, outline buttons, dot + text status labels, unruled tables, gridless charts.",
+  "references": [
+    {
+      "refId": "REF-PRIMER-TYPE",
+      "borrowed": "type scale structure (applied with different faces)"
+    },
+    {
+      "refId": "REF-GOVUK-TYPE",
+      "borrowed": "line-height rhythm"
+    }
+  ],
+  "strengths": [
+    "Distinct, calm brand character; reads like a report",
+    "Large figures are easy to quote"
+  ],
+  "limitations": [
+    "Lower data density; tables need more scrolling",
+    "Serif headings depend on installed system fonts (Georgia/Cambria)"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). Sources are reference-only; no code, assets, brand colours or copy taken.",
+  "changes": [
+    "Phase 08: focused single-column form, agenda calendar, dot-and-stem charts (editorial reading)."
+  ]
+}

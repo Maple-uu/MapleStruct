@@ -1,0 +1,78 @@
+{
+  "templateId": "workbench",
+  "name": "Workbench Minimal",
+  "version": "1.0.0",
+  "origin": "ade-original (Phase 08)",
+  "summary": "Quiet work tool: a sidebar that folds to icons, a working column with an inspector column, outline panels without shadows, a master-detail table and a joined figure strip. Small type and tight rhythm for people who live in the tool all day.",
+  "suitableFor": {
+    "purposes": [
+      "internal-operations",
+      "project-collaboration",
+      "daily-use",
+      "data-heavy"
+    ],
+    "audiences": [
+      "staff",
+      "power-users",
+      "daily-use",
+      "long-sessions"
+    ],
+    "modules": [
+      "data-table",
+      "dashboard",
+      "form",
+      "calendar"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#4c5fd5",
+    "neutral": "zinc",
+    "font": "system-sans",
+    "heading_font": "same",
+    "font_size": 13,
+    "spacing": "tight",
+    "radius": "small",
+    "shadow": "none",
+    "density": "compact",
+    "nav": "collapsible",
+    "nav_style": "soft",
+    "card": "outline",
+    "table": "lines",
+    "chart": "clean",
+    "icon": "thin",
+    "motion": "reduced",
+    "layout": "workspace",
+    "heading": "standard",
+    "button": "outline",
+    "badge": "dot",
+    "backdrop": "plain",
+    "table_layout": "split",
+    "kpi_style": "strip",
+    "chart_style": "lollipop",
+    "form_layout": "inline",
+    "calendar_view": "split"
+  },
+  "layout": "Collapsible sidebar; dashboard = working column (figures, recent items, chart) + inspector column (upcoming, periods); list pages pair a compact table with a details panel.",
+  "components": "Outline panels, no shadows, 13px base type, dot status labels, outline buttons, inline form labels, mini-month calendar beside the agenda.",
+  "references": [
+    {
+      "refId": "REF-CARBON-TABLE",
+      "borrowed": "row density and selection pattern for a compact list (applied with different styling)"
+    },
+    {
+      "refId": "REF-PRIMER-TYPE",
+      "borrowed": "small-type hierarchy for dense tools"
+    }
+  ],
+  "strengths": [
+    "High information density without visual noise",
+    "Details stay visible while scanning a list"
+  ],
+  "limitations": [
+    "13px type is small for occasional or older users",
+    "Inspector column needs ≥1280px; below that it stacks"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). No code, assets, brand colours or copy taken from any product."
+}

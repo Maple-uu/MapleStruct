@@ -1,0 +1,59 @@
+.summary dl { margin:0; } .summary dl div { display:flex; gap:12px; align-items:baseline; }
+.summary dd { margin:0; font-weight:bold; } meter { display:block; width:min(100%, 320px); height:20px; }
+
+main[data-page="dashboard"] {
+  --ade-badge-pad-x: var(--ade-space-8);
+  --ade-btn-pad-x: var(--ade-space-12);
+  --ade-card-pad-x: var(--ade-space-20);
+  --ade-chart-1: #3b5bdb;
+  --ade-color-accent: #3b5bdb;
+  --ade-color-accent-subtle: #f3f5fd;
+  --ade-color-fg-muted: #617291;
+  --ade-font-heading: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ade-kpi-weight: 600;
+  --ade-leading-3xl: 1.25;
+  --ade-space-12: 15px;
+  --ade-space-16: 20px;
+  --ade-space-20: 25px;
+  --ade-space-24: 30px;
+  --ade-space-32: 40px;
+  --ade-space-4: 5px;
+  --ade-space-40: 50px;
+  --ade-space-48: 60px;
+  --ade-space-64: 80px;
+  --ade-space-8: 10px;
+  --ade-text-3xl: 2rem;
+  --ade-text-xl: 1.25rem;
+}
+@scope (main[data-page="dashboard"]) {
+.overview { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:var(--ade-space-16); }
+.panel { margin:0; }
+.summary { grid-column:1 / -1; }
+.summary dl { display:flex; flex-wrap:wrap; gap:var(--ade-space-48); margin:0; }
+.summary dl div { display:flex; flex-direction:column; align-items:start; gap:var(--ade-space-4); }
+.summary dt { color:var(--ade-color-fg-muted); } .summary dd { font:var(--ade-kpi-weight) var(--ade-text-3xl)/var(--ade-leading-3xl) var(--ade-font-heading); margin:0; }
+.queue { background:var(--ade-color-accent-subtle); border-color:var(--ade-color-accent); } .queue strong { font-size:var(--ade-text-xl); }
+.distribution meter { width:100%; accent-color:var(--ade-chart-1); }
+@media (max-width:700px) { .overview { grid-template-columns:minmax(0,1fr); } }
+
+}
+
+main[data-page="dashboard"] {
+  --ade-badge-pad-x: var(--ade-space-8);
+  --ade-btn-pad-x: var(--ade-space-12);
+  --ade-card-pad-x: var(--ade-space-20);
+  --ade-space-12: 15px;
+  --ade-space-16: 20px;
+  --ade-space-20: 25px;
+  --ade-space-24: 30px;
+  --ade-space-32: 40px;
+  --ade-space-4: 5px;
+  --ade-space-40: 50px;
+  --ade-space-48: 60px;
+  --ade-space-64: 80px;
+  --ade-space-8: 10px;
+}
+@scope (main[data-page="dashboard"]) {
+div.overview > section.panel.distribution > p > label { column-gap: var(--ade-space-4); row-gap: var(--ade-space-4); }
+
+}

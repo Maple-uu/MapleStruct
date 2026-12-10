@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>经典工作区 · MapleStruct</title>
+  <link rel="stylesheet" href="/ui/workspace.css">
+</head>
+<body>
+  <!-- MapleStruct interactive design workspace (local, 127.0.0.1). All design state lives in the design session folder. -->
+  <div id="ws" class="ws" aria-busy="true">
+    <header class="topbar" id="topbar" role="toolbar" aria-label="Workspace toolbar"></header>
+    <aside class="left" id="left" aria-label="Project panels"></aside>
+    <main class="stage" id="stage" tabindex="0" aria-label="Design canvas">
+      <div class="loading" id="loading"><div><div class="spinner"></div>Opening workspace…</div></div>
+    </main>
+    <aside class="right" id="right" aria-label="Inspector"></aside>
+    <footer class="statusbar" id="statusbar" aria-live="polite"></footer>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/ui/layoutcss.js"></script>
+  <script src="/ui/workspace.js"></script>
+  <script src="/ui/sketch.js"></script>
+</body>
+</html>

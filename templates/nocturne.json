@@ -1,0 +1,78 @@
+{
+  "templateId": "nocturne",
+  "name": "Nocturne Bento",
+  "version": "2.1.0",
+  "origin": "research-synthesis",
+  "summary": "Dark analytics board: asymmetric bento tiles with one accent hero figure, soft tinted tiles, large radii, light display headings, pill buttons, black icon rail and a faint glow behind the page.",
+  "suitableFor": {
+    "purposes": [
+      "analytics",
+      "monitoring",
+      "data-heavy",
+      "daily-use"
+    ],
+    "audiences": [
+      "power-users",
+      "analysts",
+      "long-sessions"
+    ],
+    "modules": [
+      "dashboard",
+      "data-visualization",
+      "data-table"
+    ]
+  },
+  "params": {
+    "theme": "dark",
+    "accent": "#15aabf",
+    "neutral": "zinc",
+    "font": "geometric",
+    "heading_font": "same",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "large",
+    "shadow": "none",
+    "density": "comfortable",
+    "nav": "rail",
+    "card": "tinted",
+    "table": "minimal",
+    "chart": "clean",
+    "icon": "thin",
+    "motion": "standard",
+    "layout": "bento",
+    "nav_style": "contrast",
+    "heading": "display",
+    "button": "pill",
+    "badge": "soft",
+    "backdrop": "glow",
+    "kpi_style": "trend",
+    "chart_style": "area",
+    "form_layout": "sectioned",
+    "calendar_view": "split"
+  },
+  "layout": "Bento grid on the overview: a 2x2 accent hero figure, smaller figure tiles, mixed-width list tiles, full-width chart; icon rail on the left.",
+  "components": "Borderless tinted tiles with large radii, light 36px display headings, pill buttons, soft badges, gridless charts.",
+  "references": [
+    {
+      "refId": "REF-CARBON-THEMES",
+      "borrowed": "dark theme layering and token value swap"
+    },
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "borrowed": "axis and zero-baseline rules"
+    }
+  ],
+  "strengths": [
+    "Key figure is unmistakable; charts and status colours stand out",
+    "Comfortable for long sessions in low light"
+  ],
+  "limitations": [
+    "Dark UI is harder to print and to screenshot for reports",
+    "Bento arrangement applies to the overview only; icon rail hides labels until hover/focus"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). Sources are reference-only; no code, assets, brand colours or copy taken.",
+  "changes": [
+    "Phase 08: key figures with trend lines, area charts, sectioned form, mini-month + agenda calendar."
+  ]
+}

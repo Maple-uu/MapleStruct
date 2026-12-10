@@ -1,0 +1,82 @@
+{
+  "templateId": "meridian",
+  "name": "Meridian Studio",
+  "version": "1.1.0",
+  "origin": "research-synthesis (Phase 02 baseline)",
+  "summary": "Calm, light product UI: white cards on a faint slate canvas, one blue accent, small radii, quiet shadows. Balanced density.",
+  "suitableFor": {
+    "purposes": [
+      "internal-operations",
+      "procurement",
+      "daily-use",
+      "small-org"
+    ],
+    "audiences": [
+      "staff",
+      "admins",
+      "daily-use"
+    ],
+    "modules": [
+      "dashboard",
+      "data-table",
+      "form",
+      "calendar",
+      "data-visualization"
+    ]
+  },
+  "params": {
+    "theme": "light",
+    "accent": "#3b5bdb",
+    "neutral": "slate",
+    "font": "system-sans",
+    "heading_font": "same",
+    "font_size": 14,
+    "spacing": "normal",
+    "radius": "small",
+    "shadow": "subtle",
+    "density": "compact",
+    "nav": "sidebar",
+    "card": "raised",
+    "table": "lines",
+    "chart": "gridded",
+    "icon": "regular",
+    "motion": "reduced",
+    "layout": "cards",
+    "nav_style": "soft",
+    "heading": "standard",
+    "button": "solid",
+    "badge": "soft",
+    "backdrop": "plain"
+  },
+  "layout": "Card grid: left sidebar, four KPI cards, two-column card rows, full-width chart card.",
+  "components": "White raised cards with small radii and hairline borders; filled accent buttons; soft pill badges; tinted active nav item.",
+  "references": [
+    {
+      "refId": "REF-CARBON-TABLE",
+      "borrowed": "row-height density token, toolbar/batch bar"
+    },
+    {
+      "refId": "REF-PRIMER-TYPE",
+      "borrowed": "system font stack, compact type scale"
+    },
+    {
+      "refId": "REF-GOVUK-QUESTIONS",
+      "borrowed": "form labelling and error summary"
+    },
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "borrowed": "zero baseline, gaps not interpolated"
+    }
+  ],
+  "strengths": [
+    "Familiar SaaS look; low learning cost",
+    "Good balance of density and air",
+    "Exactly matches the Phase 02 delivered design"
+  ],
+  "limitations": [
+    "Generic; little brand character",
+    "Compact rows are tight for touch on tablets"
+  ],
+  "schema": "ade.template/0.1",
+  "license": "Template definition: project-owned (ADE). Sources are reference-only; no code, assets, brand colours or copy taken."
+}

@@ -1,0 +1,72 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "poster",
+ "order": 4,
+ "name": {
+  "zh": "海报",
+  "en": "Poster"
+ },
+ "summary": {
+  "zh": "大胆的大色块：紫色导航整块铺满、粗黑体标题、粗边框硬阴影、点阵底纹。适合需要一眼记住的门户和活动页面。",
+  "en": "Bold colour blocks: a full violet navigation, heavy black headings, thick borders with hard shadows, a dot pattern."
+ },
+ "typeLabel": {
+  "zh": "标题黑体（粗）· 正文微软雅黑",
+  "en": "headings SimHei (heavy) · text Microsoft YaHei"
+ },
+ "colorLabel": {
+  "zh": "浅色 · 大色块（紫）",
+  "en": "light · colour blocks (violet)"
+ },
+ "basedOn": "poster",
+ "fonts": {
+  "body": [
+   "Century Gothic",
+   "Segoe UI",
+   "Microsoft YaHei UI",
+   "Microsoft YaHei",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Arial Black",
+   "Segoe UI Black",
+   "SimHei",
+   "黑体",
+   "Heiti SC",
+   "Noto Sans CJK SC",
+   "sans-serif"
+  ]
+ },
+ "params": {
+  "theme": "light",
+  "accent": "#6741d9",
+  "neutral": "stone",
+  "font": "geometric",
+  "heading_font": "same",
+  "font_size": 15,
+  "spacing": "normal",
+  "radius": "none",
+  "shadow": "none",
+  "density": "comfortable",
+  "nav": "sidebar",
+  "card": "brutal",
+  "table": "lines",
+  "chart": "bold",
+  "icon": "bold",
+  "motion": "standard",
+  "layout": "cards",
+  "nav_style": "accent",
+  "heading": "heavy",
+  "button": "block",
+  "badge": "tag",
+  "backdrop": "dots",
+  "table_layout": "grouped",
+  "kpi_style": "meter",
+  "chart_style": "bullet",
+  "form_layout": "stepper",
+  "calendar_view": "month"
+ }
+}

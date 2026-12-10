@@ -1,0 +1,71 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "soft",
+ "order": 5,
+ "name": {
+  "zh": "柔和",
+  "en": "Soft"
+ },
+ "summary": {
+  "zh": "圆润友好：顶部胶囊标签导航、大圆角悬浮卡片、光晕背景、宽松留白，标题用幼圆。适合面向学生、新用户或预约服务。",
+  "en": "Round and friendly: pill tabs on top, large rounded floating cards, a soft glow, generous space, rounded headings."
+ },
+ "typeLabel": {
+  "zh": "标题幼圆 · 正文微软雅黑",
+  "en": "headings YouYuan (rounded) · text Microsoft YaHei"
+ },
+ "colorLabel": {
+  "zh": "浅色 · 主题色标签与光晕（玫红）",
+  "en": "light · accent tabs and glow (rose)"
+ },
+ "basedOn": "pebble",
+ "fonts": {
+  "body": [
+   "Segoe UI",
+   "Microsoft YaHei UI",
+   "Microsoft YaHei",
+   "PingFang SC",
+   "Noto Sans CJK SC",
+   "Source Han Sans SC",
+   "sans-serif"
+  ],
+  "heading": [
+   "Segoe UI",
+   "YouYuan",
+   "幼圆",
+   "Yuanti SC",
+   "Microsoft YaHei UI",
+   "Noto Sans CJK SC",
+   "sans-serif"
+  ]
+ },
+ "params": {
+  "theme": "light",
+  "accent": "#c2255c",
+  "neutral": "stone",
+  "font": "geometric",
+  "heading_font": "same",
+  "font_size": 15,
+  "spacing": "airy",
+  "radius": "large",
+  "shadow": "elevated",
+  "density": "spacious",
+  "nav": "tabs",
+  "nav_style": "accent",
+  "card": "floating",
+  "table": "minimal",
+  "chart": "clean",
+  "icon": "bold",
+  "motion": "expressive",
+  "layout": "stack",
+  "heading": "heavy",
+  "button": "pill",
+  "badge": "soft",
+  "backdrop": "glow",
+  "table_layout": "cards",
+  "kpi_style": "meter",
+  "chart_style": "lollipop",
+  "form_layout": "focused",
+  "calendar_view": "agenda"
+ }
+}

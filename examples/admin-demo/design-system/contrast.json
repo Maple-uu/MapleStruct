@@ -1,0 +1,258 @@
+[
+  {
+    "fg": "fg",
+    "bg": "bg",
+    "ratio": 14.09,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "fg",
+    "bg": "surface",
+    "ratio": 14.59,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "fg-muted",
+    "bg": "surface",
+    "ratio": 4.86,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "fg-muted",
+    "bg": "surface-subtle",
+    "ratio": 4.53,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "accent",
+    "bg": "surface",
+    "ratio": 5.67,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "accent-fg",
+    "bg": "accent",
+    "ratio": 5.67,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "fg-subtle",
+    "bg": "surface",
+    "ratio": 3.07,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "focus",
+    "bg": "surface",
+    "ratio": 3.39,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "border-strong",
+    "bg": "surface",
+    "ratio": 1.93,
+    "min": 1.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "accent",
+    "bg": "accent-subtle",
+    "ratio": 5.21,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "fg-muted",
+    "bg": "bg",
+    "ratio": 4.69,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "success",
+    "bg": "surface",
+    "ratio": 5.16,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "warning",
+    "bg": "surface",
+    "ratio": 5.21,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "danger",
+    "bg": "surface",
+    "ratio": 5.35,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "info",
+    "bg": "surface",
+    "ratio": 5.13,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "success",
+    "bg": "success-subtle",
+    "ratio": 4.61,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "warning",
+    "bg": "warning-subtle",
+    "ratio": 4.68,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "danger",
+    "bg": "danger-subtle",
+    "ratio": 4.66,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "info",
+    "bg": "info-subtle",
+    "ratio": 4.51,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "accent",
+    "bg": "bg",
+    "ratio": 5.47,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "success",
+    "bg": "bg",
+    "ratio": 4.98,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "warning",
+    "bg": "bg",
+    "ratio": 5.03,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "danger",
+    "bg": "bg",
+    "ratio": 5.16,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "info",
+    "bg": "bg",
+    "ratio": 4.95,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "chart-1",
+    "bg": "surface",
+    "ratio": 5.67,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "chart-2",
+    "bg": "surface",
+    "ratio": 3.12,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "chart-3",
+    "bg": "surface",
+    "ratio": 3.13,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "chart-4",
+    "bg": "surface",
+    "ratio": 4.85,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "chart-5",
+    "bg": "surface",
+    "ratio": 3.43,
+    "min": 3.0,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "nav-fg",
+    "bg": "nav-bg",
+    "ratio": 14.59,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "nav-muted",
+    "bg": "nav-bg",
+    "ratio": 4.86,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  },
+  {
+    "fg": "nav-active-fg",
+    "bg": "nav-active-bg",
+    "ratio": 5.21,
+    "min": 4.5,
+    "pass": true,
+    "scope": "global"
+  }
+]

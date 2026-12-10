@@ -1,0 +1,27 @@
+/* ADE demo icon set — authored for this project (24×24, 1.75px stroke, round caps). Data only: path strings. */
+window.ADE_ICONS = {
+  dashboard: "M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z",
+  table: "M4 5h16v14H4zM4 10h16M4 14.5h16M10 10v9",
+  form: "M5 4h10l4 4v12H5zM15 4v4h4M8 12h8M8 16h5",
+  calendar: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h2M12 14h2M16 14h0.5",
+  chart: "M4 20h16M7 16v-5M12 16V7M17 16v-8",
+  search: "M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM15.5 15.5 20 20",
+  plus: "M12 5v14M5 12h14",
+  check: "M5 12.5 10 17 19 7",
+  x: "M6 6l12 12M18 6 6 18",
+  left: "M15 5l-7 7 7 7",
+  right: "M9 5l7 7-7 7",
+  menu: "M4 7h16M4 12h16M4 17h16",
+  up: "M12 19V5M6 11l6-6 6 6",
+  down: "M12 5v14M6 13l6 6 6-6",
+  alert: "M12 4 21 19H3zM12 10v4M12 16.5v.5",
+  download: "M12 4v11M7 10l5 5 5-5M5 20h14",
+  inbox: "M4 13l2.5-8h11L20 13v6H4zM4 13h5l1 2h4l1-2h5",
+  sort: "M8 6v12M5 9l3-3 3 3M16 18V6M13 15l3 3 3-3",
+  bell: "M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5h4",
+  panel: "M4 5h16v14H4zM9.5 5v14",
+  info: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8v.5",
+  refresh: "M19 12a7 7 0 1 1-2.05-4.95M19 5v4h-4",
+  clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7.5V12l3 2",
+  layers: "M12 4 3 9l9 5 9-5zM3 14l9 5 9-5"
+};

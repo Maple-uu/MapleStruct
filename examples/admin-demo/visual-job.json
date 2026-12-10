@@ -1,0 +1,64 @@
+{
+  "origin": "file://",
+  "target": "admin demo — approved version",
+  "pages": [
+    {
+      "name": "dashboard",
+      "file": "site/index.html",
+      "hash": "#/dashboard",
+      "waitFor": "#view *"
+    },
+    {
+      "name": "orders",
+      "file": "site/index.html",
+      "hash": "#/orders",
+      "waitFor": "#view *"
+    },
+    {
+      "name": "request",
+      "file": "site/index.html",
+      "hash": "#/request",
+      "waitFor": "#view *"
+    },
+    {
+      "name": "schedule",
+      "file": "site/index.html",
+      "hash": "#/schedule",
+      "waitFor": "#view *"
+    },
+    {
+      "name": "analytics",
+      "file": "site/index.html",
+      "hash": "#/analytics",
+      "waitFor": "#view *"
+    }
+  ],
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "keyboardWidths": [
+    1440,
+    390
+  ],
+  "exceptions": [
+    {
+      "rule": "C-SPACING-SCALE",
+      "page": "orders",
+      "match": "input#q",
+      "kind": "technical-constraint",
+      "reason": "Technical constraint (project-level, D-065): left padding of the search field reserves room for the absolutely positioned 18 px search icon (10 px inset + 18 px icon + 6 px gap = 34 px) so typed text never runs under the icon. Not an aesthetic preference of the user.",
+      "approvedBy": "user, Phase 06 instruction §2 (conditional on technical necessity; necessity assessed by Claude Code)"
+    }
+  ]
+}

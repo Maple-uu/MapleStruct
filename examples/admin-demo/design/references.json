@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "ade.references/0.1",
+  "retrievalNote": "Retrieved 2026-12-05 by Claude Code via WebFetch (text extraction of public documentation pages; no screenshots, DOM or CSS captured). Observations paraphrase the sources; derived rules are ADE's own abstractions. Nothing copied.",
+  "references": [
+    {
+      "refId": "REF-CARBON-TABLE",
+      "url": "https://carbondesignsystem.com/components/data-table/usage/",
+      "title": "Data table | Carbon Design System",
+      "accessedAt": "2026-12-05",
+      "evidenceType": "documentation_text",
+      "retrievedBy": "Claude Code WebFetch (text)",
+      "modules": [
+        "data-table"
+      ],
+      "observations": [
+        "Five row heights: xs 24, sm 32, md 40 (default), lg 48, xl 64 px; xl only for two-line rows",
+        "Header row and toolbar height follow the row size",
+        "Toolbar reserved for global actions, up to five, overflow beyond; search at left",
+        "Batch action bar appears at the top when rows are selected; row-level actions disabled meanwhile",
+        "Zebra stripes optional; row hover should always be enabled",
+        "Pagination at the bottom; skeleton loading instead of spinners",
+        "Column titles one or two words, sentence case"
+      ],
+      "derivedRules": [
+        {
+          "ruleId": "R-TABLE-01",
+          "text": "Row height is a single density token (32 compact / 40 comfortable); header and toolbar derive from it."
+        },
+        {
+          "ruleId": "R-TABLE-02",
+          "text": "Toolbar: search left, at most five global actions right; selection swaps the toolbar for a batch bar."
+        },
+        {
+          "ruleId": "R-TABLE-03",
+          "text": "Hover is always on; zebra striping is a user preference, not a default."
+        },
+        {
+          "ruleId": "R-TABLE-04",
+          "text": "Pagination below the table; loading uses skeleton rows; empty state names the next action."
+        }
+      ],
+      "license": "IBM copyright, ibm.com/legal terms of use (documentation); no open licence stated on page",
+      "usage": "reference"
+    },
+    {
+      "refId": "REF-GOVUK-QUESTIONS",
+      "url": "https://design-system.service.gov.uk/patterns/question-pages/",
+      "title": "Question pages – GOV.UK Design System",
+      "accessedAt": "2026-12-05",
+      "evidenceType": "documentation_text",
+      "retrievedBy": "Claude Code WebFetch (text)",
+      "modules": [
+        "form"
+      ],
+      "observations": [
+        "Back link, page heading and a left-aligned Continue button",
+        "One question per page is preferred; label can double as heading",
+        "Hint text: a single short sentence, no links",
+        "Mark optional fields with '(optional)'; never mark mandatory fields with asterisks",
+        "Test without a progress indicator first; if used prefer 'Question 3 of 9' style"
+      ],
+      "derivedRules": [
+        {
+          "ruleId": "R-FORM-01",
+          "text": "Optional fields carry '(optional)' in the label; required fields are unmarked; no asterisks."
+        },
+        {
+          "ruleId": "R-FORM-02",
+          "text": "Hints are one short sentence under the label; no links in hints."
+        },
+        {
+          "ruleId": "R-FORM-03",
+          "text": "Primary action left-aligned at the end of the form; a review step precedes irreversible submission."
+        }
+      ],
+      "license": "Open Government Licence v3.0 (content), per site footer",
+      "usage": "reference"
+    },
+    {
+      "refId": "REF-PRIMER-TYPE",
+      "url": "https://primer.style/product/primitives/typography/",
+      "title": "Typography | Primer",
+      "accessedAt": "2026-12-05",
+      "evidenceType": "documentation_text",
+      "retrievedBy": "Claude Code WebFetch (text); companion page /product/getting-started/foundations/typography also read",
+      "modules": [
+        "dashboard",
+        "data-table",
+        "form",
+        "calendar",
+        "data-visualization"
+      ],
+      "observations": [
+        "rem font sizes 0.75–2.5rem; unitless line heights 1.25–1.75 aligned to a 4px grid",
+        "Weights limited to a few named tokens (300/400/500/600)",
+        "Keep lines around 80 characters or less; left-aligned, ragged right",
+        "Do not use colour as the primary means of emphasis"
+      ],
+      "derivedRules": [
+        {
+          "ruleId": "R-TYPE-01",
+          "text": "Seven-step rem type scale with unitless line heights on a 4px rhythm; three weights only (400/500/600)."
+        },
+        {
+          "ruleId": "R-TYPE-02",
+          "text": "Emphasis by weight and size, never by colour alone; prose capped near 80 characters per line."
+        }
+      ],
+      "license": "not stated on pages read",
+      "usage": "reference"
+    },
+    {
+      "refId": "REF-CARBON-DATAVIZ",
+      "url": "https://carbondesignsystem.com/building-blocks/data-visualization/axes-and-labels",
+      "title": "Axes and labels | Carbon Design System",
+      "accessedAt": "2026-12-05",
+      "evidenceType": "documentation_text",
+      "retrievedBy": "Claude Code WebFetch (text); also read /data-visualization/getting-started/ and /building-blocks/data-visualization/simple-charts",
+      "modules": [
+        "data-visualization",
+        "dashboard"
+      ],
+      "observations": [
+        "Numerical axes start at zero for bar and area comparisons",
+        "Line charts may crop the Y axis because they communicate trends",
+        "Never interpolate across periods without data; label gap start and end",
+        "Bar charts compare values; line charts show trends at regular intervals"
+      ],
+      "derivedRules": [
+        {
+          "ruleId": "R-CHART-01",
+          "text": "Bar charts for period comparison with a zero baseline; line charts for trends."
+        },
+        {
+          "ruleId": "R-CHART-02",
+          "text": "Missing periods render as gaps, never interpolated."
+        },
+        {
+          "ruleId": "R-CHART-03",
+          "text": "Every chart has a text legend and a 'view as table' alternative."
+        }
+      ],
+      "license": "IBM copyright, ibm.com/legal terms of use (documentation); no open licence stated on page",
+      "usage": "reference"
+    },
+    {
+      "refId": "REF-CARBON-THEMES",
+      "url": "https://carbondesignsystem.com/elements/themes/overview/",
+      "title": "Themes | Carbon Design System",
+      "accessedAt": "2026-12-05",
+      "evidenceType": "documentation_text",
+      "retrievedBy": "Claude Code WebFetch (text), Phase 03 template research",
+      "modules": [
+        "dashboard",
+        "data-table",
+        "data-visualization"
+      ],
+      "observations": [
+        "Four themes (two light, two dark) share one set of token names and roles; only the values assigned to tokens change per theme",
+        "In the darkest theme the page background is the darkest step and input fields sit one step lighter (layering upward)",
+        "Primary text and primary icons invert from near-black to near-white; secondary text also lightens",
+        "Strong borders shift one step between light and dark themes"
+      ],
+      "derivedRules": [
+        {
+          "ruleId": "R-THEME-01",
+          "text": "Light and dark themes are value swaps of the same semantic tokens; components never reference theme-specific names."
+        },
+        {
+          "ruleId": "R-THEME-02",
+          "text": "In dark themes surfaces get lighter as they rise (bg < surface < raised/field); text and accent are lightened until they pass contrast on the raised surface."
+        }
+      ],
+      "license": "Copyright IBM (page footer); no open licence stated on page",
+      "usage": "reference"
+    },
+    {
+      "refId": "REF-GOVUK-TYPE",
+      "url": "https://design-system.service.gov.uk/styles/type-scale/",
+      "title": "Type scale – GOV.UK Design System",
+      "accessedAt": "2026-12-05",
+      "evidenceType": "documentation_text",
+      "retrievedBy": "Claude Code WebFetch (text), Phase 03 template research",
+      "modules": [
+        "form",
+        "dashboard"
+      ],
+      "observations": [
+        "Body text is 19px with a 25px line height on all screen sizes; a smaller body style is 16px/20px",
+        "Line heights are multiples of 5px to match the spacing scale and create vertical rhythm",
+        "Headings shrink most on small screens (large-screen scale applies above the 640px breakpoint)",
+        "Sizes are output in rem/em so text scales with zoom; the scale was iterated for readability on different devices"
+      ],
+      "derivedRules": [
+        {
+          "ruleId": "R-TYPE-03",
+          "text": "Accessibility-first templates use a 16px minimum body size and a larger, airier scale; sizes are emitted in rem."
+        },
+        {
+          "ruleId": "R-TYPE-04",
+          "text": "Line heights are unitless ratios bound to the spacing rhythm, so changing font size keeps vertical rhythm."
+        }
+      ],
+      "license": "Open Government Licence v3.0 (content), Crown copyright, per page footer",
+      "usage": "reference"
+    }
+  ]
+}

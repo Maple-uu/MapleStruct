@@ -1,0 +1,70 @@
+{
+ "schema": "ade.site-theme/0.1",
+ "id": "civic",
+ "order": 7,
+ "name": {
+  "zh": "公文",
+  "en": "Civic"
+ },
+ "summary": {
+  "zh": "正式、清楚、字大：顶部深色通栏、宋体正文、黑体标题、直角描边、分步表单。适合通知、制度和办事流程。",
+  "en": "Formal, clear, large type: a dark top band, Song (serif) text, Hei headings, square outlines, step-by-step forms."
+ },
+ "typeLabel": {
+  "zh": "标题黑体 · 正文宋体 · 16px",
+  "en": "headings SimHei · text SimSun (Song) · 16px"
+ },
+ "colorLabel": {
+  "zh": "浅色 · 深色通栏 + 藏青强调",
+  "en": "light · dark band + navy accent"
+ },
+ "basedOn": "civic",
+ "fonts": {
+  "body": [
+   "Segoe UI",
+   "SimSun",
+   "宋体",
+   "Songti SC",
+   "Noto Serif CJK SC",
+   "serif"
+  ],
+  "heading": [
+   "Segoe UI Semibold",
+   "Segoe UI",
+   "SimHei",
+   "黑体",
+   "Heiti SC",
+   "Noto Sans CJK SC",
+   "sans-serif"
+  ]
+ },
+ "params": {
+  "theme": "light",
+  "accent": "#23497e",
+  "neutral": "gray",
+  "font": "system-sans",
+  "heading_font": "same",
+  "font_size": 16,
+  "spacing": "normal",
+  "radius": "none",
+  "shadow": "none",
+  "density": "spacious",
+  "nav": "topbar",
+  "card": "outline",
+  "table": "lines",
+  "chart": "bold",
+  "icon": "bold",
+  "motion": "reduced",
+  "layout": "stack",
+  "nav_style": "contrast",
+  "heading": "heavy",
+  "button": "solid",
+  "badge": "outline",
+  "backdrop": "plain",
+  "form_layout": "stepper",
+  "calendar_view": "agenda",
+  "table_layout": "standard",
+  "kpi_style": "stat",
+  "chart_style": "bars"
+ }
+}
