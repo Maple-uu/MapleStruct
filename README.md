@@ -6,7 +6,7 @@
 
 <p align="center">An AI-native visual builder for functional management systems — for humans, AI agents, and hybrid teams.</p>
 
-<p align="center"><a href="../../archive/refs/heads/main.zip"><b>⬇ Download ZIP</b></a> (no Git needed) · <a href="README.zh-CN.md">中文</a> · <a href="docs/USER_GUIDE.md">User guide</a> · <a href="RELEASE_NOTES.md">Release notes</a> · <a href="SECURITY.md">Security</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="LICENSE">Apache-2.0</a></p>
+<p align="center"><a href="../../archive/refs/heads/main.zip"><b>⬇ Download ZIP</b></a> (no Git needed) · <a href="#quick-start">git clone</a> · <a href="README.zh-CN.md">中文</a> · <a href="docs/USER_GUIDE.md">User guide</a> · <a href="RELEASE_NOTES.md">Release notes</a> · <a href="SECURITY.md">Security</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="LICENSE">Apache-2.0</a></p>
 
 ---
 
@@ -89,8 +89,12 @@ In the **exported app**, without writing code:
 
 You need **Python 3.10+** ([python.org](https://www.python.org/downloads/); on Windows tick *Add python.exe to PATH*) and **Microsoft Edge or Google Chrome**. Nothing else to install.
 
-1. **Download:** click [**⬇ Download ZIP**](../../archive/refs/heads/main.zip), or the green **Code** button → **Download ZIP**. Versioned packages with SHA-256 checksums are on the [Releases](../../releases) page.
-2. **Unzip** it anywhere.
+1. **Download:** click [**⬇ Download ZIP**](../../archive/refs/heads/main.zip), or the green **Code** button → **Download ZIP**. With Git:
+   ```
+   git clone https://github.com/Maple-uu/MapleStruct.git
+   ```
+   Versioned packages with SHA-256 checksums are on the [Releases](../../releases) page.
+2. **Unzip** it anywhere (not needed after `git clone`).
 3. **Start:** on Windows, double-click `Open-MapleStruct.cmd` (if Windows warns about a downloaded file, choose *Run*). On macOS / Linux: `python3 scripts/maplestruct.py design workspace open examples/admin-demo/design-session`
 4. The builder opens with a demo system (synthetic data). Click **New system** to create your own.
 5. **Propose as a version…** → approve it → **⋯ → Export approved app (.zip)**.

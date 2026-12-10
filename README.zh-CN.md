@@ -6,7 +6,7 @@
 
 <p align="center">面向人员、AI Agent 与混合团队的 AI 原生可视化管理系统搭建工具。</p>
 
-<p align="center"><a href="../../archive/refs/heads/main.zip"><b>⬇ 下载 ZIP</b></a>（无需 Git）· <a href="README.md">English</a> · <a href="docs/USER_GUIDE.zh.md">使用指南</a> · <a href="RELEASE_NOTES.md">发布说明</a> · <a href="docs/SECURITY.zh-CN.md">安全与隐私</a> · <a href="CONTRIBUTING.md">参与贡献</a> · <a href="LICENSE">Apache-2.0</a></p>
+<p align="center"><a href="../../archive/refs/heads/main.zip"><b>⬇ 下载 ZIP</b></a>（无需 Git）· <a href="#快速开始">git clone</a> · <a href="README.md">English</a> · <a href="docs/USER_GUIDE.zh.md">使用指南</a> · <a href="RELEASE_NOTES.md">发布说明</a> · <a href="docs/SECURITY.zh-CN.md">安全与隐私</a> · <a href="CONTRIBUTING.md">参与贡献</a> · <a href="LICENSE">Apache-2.0</a></p>
 
 ---
 
@@ -89,8 +89,12 @@
 
 需要 **Python 3.10+**（[python.org](https://www.python.org/downloads/)，Windows 安装时勾选 *Add python.exe to PATH*）和 **Microsoft Edge 或 Google Chrome**，无需安装其他东西。
 
-1. **下载**：点 [**⬇ 下载 ZIP**](../../archive/refs/heads/main.zip)，或点绿色的 **Code** 按钮 → **Download ZIP**。带 SHA-256 校验的版本包在 [Releases](../../releases) 页面。
-2. **解压**到任意位置。
+1. **下载**：点 [**⬇ 下载 ZIP**](../../archive/refs/heads/main.zip)，或点绿色的 **Code** 按钮 → **Download ZIP**。使用 Git：
+   ```
+   git clone https://github.com/Maple-uu/MapleStruct.git
+   ```
+   带 SHA-256 校验的版本包在 [Releases](../../releases) 页面。
+2. **解压**到任意位置（用 `git clone` 下载的无需解压）。
 3. **启动**：Windows 双击 `Open-MapleStruct.cmd`（如果 Windows 对下载的文件弹出安全提示，选择“运行”）。macOS / Linux：`python3 scripts/maplestruct.py design workspace open examples/admin-demo/design-session`
 4. 浏览器会打开编辑器，里面是一个示例系统（合成数据）。点 **新建系统** 创建你自己的系统。
 5. **提交为新版本…** → 你本人批准 → **⋯ → 导出已批准的应用 (.zip)**。
